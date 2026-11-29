@@ -25,7 +25,7 @@
   "ps5_release": 1795046400,
   "free": false,
   "free_source": "no free-to-play signal found",
-  "checked_at": "2026-11-28T09:39:33Z"
+  "checked_at": "2026-11-29T12:50:36Z"
  },
  "1753787976": {
   "name": "ROB RUN",
@@ -49,12 +49,6 @@
   "free_source": "IGDB tags it free-to-play",
   "checked_at": "2026-11-29T03:51:40Z"
  },
- "509663": {
-  "name": "Special Events",
-  "igdb_id": "",
-  "is_game": false,
-  "checked_at": "2026-11-28T09:39:33Z"
- },
  "32399": {
   "name": "Counter-Strike",
   "igdb_id": "",
@@ -64,12 +58,28 @@
   "ps5_release": null,
   "free": false,
   "free_source": "no free-to-play signal found",
-  "checked_at": "2026-11-28T09:39:33Z"
+  "checked_at": "2026-11-29T12:50:36Z"
  },
- "509672": {
-  "name": "IRL",
+ "29595": {
+  "name": "Dota 2",
   "igdb_id": "",
-  "is_game": false,
-  "checked_at": "2026-11-28T09:39:33Z"
+  "is_game": true,
+  "on_ps5": false,
+  "first_release": 1373328000,
+  "ps5_release": null,
+  "free": true,
+  "free_source": "IGDB tags it free-to-play",
+  "checked_at": "2026-11-29T12:50:36Z"
+ },
+ "1282866981": {
+  "name": "Delta Force",
+  "igdb_id": "262186",
+  "is_game": true,
+  "on_ps5": true,
+  "first_release": 1733356800,
+  "ps5_release": 1755561600,
+  "free": true,
+  "free_source": "IGDB tags it free-to-play",
+  "checked_at": "2026-11-29T12:50:36Z"
  }
 }
