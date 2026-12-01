@@ -3,7 +3,7 @@
   "name": "Just Chatting",
   "igdb_id": "",
   "is_game": false,
-  "checked_at": "2026-11-30T12:45:15Z"
+  "checked_at": "2026-12-01T21:44:16Z"
  },
  "18122": {
   "name": "World of Warcraft",
@@ -14,7 +14,7 @@
   "ps5_release": null,
   "free": false,
   "free_source": "no free-to-play signal found",
-  "checked_at": "2026-11-30T12:45:15Z"
+  "checked_at": "2026-12-01T21:44:16Z"
  },
  "1867279146": {
   "name": "Grand Theft Auto VI",
@@ -59,5 +59,16 @@
   "free": true,
   "free_source": "Steam says free",
   "checked_at": "2026-12-01T03:25:17Z"
+ },
+ "32399": {
+  "name": "Counter-Strike",
+  "igdb_id": "",
+  "is_game": true,
+  "on_ps5": false,
+  "first_release": 1069113600,
+  "ps5_release": null,
+  "free": false,
+  "free_source": "no free-to-play signal found",
+  "checked_at": "2026-12-01T21:44:16Z"
  }
 }
