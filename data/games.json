@@ -25,7 +25,7 @@
   "ps5_release": 1795046400,
   "free": false,
   "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-01T03:25:17Z"
+  "checked_at": "2026-12-02T17:10:11Z"
  },
  "21779": {
   "name": "League of Legends",
@@ -36,29 +36,7 @@
   "ps5_release": null,
   "free": true,
   "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-01T03:25:17Z"
- },
- "33214": {
-  "name": "Fortnite",
-  "igdb_id": "1905",
-  "is_game": true,
-  "on_ps5": true,
-  "first_release": 1593388800,
-  "ps5_release": 1605139200,
-  "free": true,
-  "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-01T03:25:17Z"
- },
- "1753787976": {
-  "name": "ROB RUN",
-  "igdb_id": "416015",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 1793750400,
-  "ps5_release": null,
-  "free": true,
-  "free_source": "Steam says free",
-  "checked_at": "2026-12-01T03:25:17Z"
+  "checked_at": "2026-12-02T17:10:11Z"
  },
  "32399": {
   "name": "Counter-Strike",
@@ -70,5 +48,16 @@
   "free": false,
   "free_source": "no free-to-play signal found",
   "checked_at": "2026-12-01T21:44:16Z"
+ },
+ "29595": {
+  "name": "Dota 2",
+  "igdb_id": "",
+  "is_game": true,
+  "on_ps5": false,
+  "first_release": 1373328000,
+  "ps5_release": null,
+  "free": true,
+  "free_source": "IGDB tags it free-to-play",
+  "checked_at": "2026-12-02T17:10:11Z"
  }
 }
