@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T17:10:11Z",
+ "generated": "2026-12-03T18:57:54Z",
  "top_n": 6,
  "pick": {
   "id": "1867279146",
@@ -6986,6 +6986,53 @@
     {
      "id": "18122",
      "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
+    }
+   ]
+  },
+  {
+   "t": "2026-12-03T18:57:54Z",
+   "top": [
+    {
+     "id": "509658",
+     "name": "Just Chatting",
+     "q": false,
+     "why": "not a game",
+     "r": 1
+    },
+    {
+     "id": "1867279146",
+     "name": "Grand Theft Auto VI",
+     "q": true,
+     "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
+     "r": 2
+    },
+    {
+     "id": "29595",
+     "name": "Dota 2",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
+     "id": "21779",
+     "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 5
