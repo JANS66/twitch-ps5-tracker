@@ -59,5 +59,16 @@
   "free": true,
   "free_source": "IGDB tags it free-to-play",
   "checked_at": "2026-12-03T18:57:54Z"
+ },
+ "515025": {
+  "name": "Overwatch",
+  "igdb_id": "125174",
+  "is_game": true,
+  "on_ps5": true,
+  "first_release": 1691625600,
+  "ps5_release": 1664841600,
+  "free": true,
+  "free_source": "Steam says free",
+  "checked_at": "2026-12-04T09:52:23Z"
  }
 }
