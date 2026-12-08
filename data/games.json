@@ -47,35 +47,7 @@
   "ps5_release": null,
   "free": false,
   "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-06T17:21:05Z"
- },
- "509663": {
-  "name": "Special Events",
-  "igdb_id": "",
-  "is_game": false,
-  "checked_at": "2026-12-06T17:21:05Z"
- },
- "516575": {
-  "name": "VALORANT",
-  "igdb_id": "126459",
-  "is_game": true,
-  "on_ps5": true,
-  "first_release": 1591056000,
-  "ps5_release": 1718323200,
-  "free": true,
-  "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-06T23:30:00Z"
- },
- "1753787976": {
-  "name": "ROB RUN",
-  "igdb_id": "416015",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 1793750400,
-  "ps5_release": null,
-  "free": true,
-  "free_source": "Steam says free",
-  "checked_at": "2026-12-07T04:28:36Z"
+  "checked_at": "2026-12-08T04:53:11Z"
  },
  "29595": {
   "name": "Dota 2",
@@ -93,5 +65,16 @@
   "igdb_id": "",
   "is_game": false,
   "checked_at": "2026-12-07T15:59:49Z"
+ },
+ "510144961": {
+  "name": "The Christmas Shift",
+  "igdb_id": "433658",
+  "is_game": true,
+  "on_ps5": false,
+  "first_release": 1796601600,
+  "ps5_release": null,
+  "free": false,
+  "free_source": "Steam says paid",
+  "checked_at": "2026-12-08T04:53:11Z"
  }
 }
