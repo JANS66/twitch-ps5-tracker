@@ -3,7 +3,7 @@
   "name": "Just Chatting",
   "igdb_id": "",
   "is_game": false,
-  "checked_at": "2026-12-07T15:59:49Z"
+  "checked_at": "2026-12-08T16:07:58Z"
  },
  "1867279146": {
   "name": "Grand Theft Auto VI",
@@ -14,7 +14,7 @@
   "ps5_release": 1795046400,
   "free": false,
   "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-07T15:59:49Z"
+  "checked_at": "2026-12-08T16:07:58Z"
  },
  "21779": {
   "name": "League of Legends",
@@ -25,7 +25,7 @@
   "ps5_release": null,
   "free": true,
   "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-07T15:59:49Z"
+  "checked_at": "2026-12-08T16:07:58Z"
  },
  "33214": {
   "name": "Fortnite",
@@ -36,7 +36,7 @@
   "ps5_release": 1605139200,
   "free": true,
   "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-07T15:59:49Z"
+  "checked_at": "2026-12-08T16:07:58Z"
  },
  "18122": {
   "name": "World of Warcraft",
@@ -49,23 +49,6 @@
   "free_source": "no free-to-play signal found",
   "checked_at": "2026-12-08T04:53:11Z"
  },
- "29595": {
-  "name": "Dota 2",
-  "igdb_id": "",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 1373328000,
-  "ps5_release": null,
-  "free": true,
-  "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-07T15:59:49Z"
- },
- "509672": {
-  "name": "IRL",
-  "igdb_id": "",
-  "is_game": false,
-  "checked_at": "2026-12-07T15:59:49Z"
- },
  "510144961": {
   "name": "The Christmas Shift",
   "igdb_id": "433658",
@@ -76,5 +59,16 @@
   "free": false,
   "free_source": "Steam says paid",
   "checked_at": "2026-12-08T04:53:11Z"
+ },
+ "32399": {
+  "name": "Counter-Strike",
+  "igdb_id": "",
+  "is_game": true,
+  "on_ps5": false,
+  "first_release": 1069113600,
+  "ps5_release": null,
+  "free": false,
+  "free_source": "no free-to-play signal found",
+  "checked_at": "2026-12-08T16:07:58Z"
  }
 }
