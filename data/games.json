@@ -3,7 +3,7 @@
   "name": "Just Chatting",
   "igdb_id": "",
   "is_game": false,
-  "checked_at": "2026-12-08T16:07:58Z"
+  "checked_at": "2026-12-10T05:09:38Z"
  },
  "1867279146": {
   "name": "Grand Theft Auto VI",
@@ -14,7 +14,7 @@
   "ps5_release": 1795046400,
   "free": false,
   "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-08T16:07:58Z"
+  "checked_at": "2026-12-10T05:09:38Z"
  },
  "21779": {
   "name": "League of Legends",
@@ -25,18 +25,7 @@
   "ps5_release": null,
   "free": true,
   "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-08T16:07:58Z"
- },
- "33214": {
-  "name": "Fortnite",
-  "igdb_id": "1905",
-  "is_game": true,
-  "on_ps5": true,
-  "first_release": 1593388800,
-  "ps5_release": 1605139200,
-  "free": true,
-  "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-08T16:07:58Z"
+  "checked_at": "2026-12-10T05:09:38Z"
  },
  "18122": {
   "name": "World of Warcraft",
@@ -49,28 +38,6 @@
   "free_source": "no free-to-play signal found",
   "checked_at": "2026-12-09T14:26:46Z"
  },
- "32399": {
-  "name": "Counter-Strike",
-  "igdb_id": "",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 1069113600,
-  "ps5_release": null,
-  "free": false,
-  "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-08T16:07:58Z"
- },
- "515025": {
-  "name": "Overwatch",
-  "igdb_id": "125174",
-  "is_game": true,
-  "on_ps5": true,
-  "first_release": 1691625600,
-  "ps5_release": 1664841600,
-  "free": true,
-  "free_source": "Steam says free",
-  "checked_at": "2026-12-09T01:58:55Z"
- },
  "32982": {
   "name": "Grand Theft Auto V",
   "igdb_id": "1020",
@@ -81,5 +48,27 @@
   "free": false,
   "free_source": "Steam says paid",
   "checked_at": "2026-12-09T14:26:46Z"
+ },
+ "1832161062": {
+  "name": "Movie Night",
+  "igdb_id": "310560",
+  "is_game": true,
+  "on_ps5": false,
+  "first_release": 1721174400,
+  "ps5_release": null,
+  "free": false,
+  "free_source": "no free-to-play signal found",
+  "checked_at": "2026-12-10T05:09:38Z"
+ },
+ "876573963": {
+  "name": "Silent Still III",
+  "igdb_id": "387378",
+  "is_game": true,
+  "on_ps5": false,
+  "first_release": null,
+  "ps5_release": null,
+  "free": false,
+  "free_source": "Steam says paid",
+  "checked_at": "2026-12-10T05:09:38Z"
  }
 }
