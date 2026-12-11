@@ -3,7 +3,7 @@
   "name": "Just Chatting",
   "igdb_id": "",
   "is_game": false,
-  "checked_at": "2026-12-10T05:09:38Z"
+  "checked_at": "2026-12-11T10:59:26Z"
  },
  "1867279146": {
   "name": "Grand Theft Auto VI",
@@ -14,7 +14,7 @@
   "ps5_release": 1795046400,
   "free": false,
   "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-10T05:09:38Z"
+  "checked_at": "2026-12-11T10:59:26Z"
  },
  "21779": {
   "name": "League of Legends",
@@ -25,7 +25,7 @@
   "ps5_release": null,
   "free": true,
   "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-10T05:09:38Z"
+  "checked_at": "2026-12-11T10:59:26Z"
  },
  "18122": {
   "name": "World of Warcraft",
@@ -37,28 +37,6 @@
   "free": false,
   "free_source": "no free-to-play signal found",
   "checked_at": "2026-12-10T21:08:41Z"
- },
- "1832161062": {
-  "name": "Movie Night",
-  "igdb_id": "310560",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 1721174400,
-  "ps5_release": null,
-  "free": false,
-  "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-10T05:09:38Z"
- },
- "876573963": {
-  "name": "Silent Still III",
-  "igdb_id": "387378",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": null,
-  "ps5_release": null,
-  "free": false,
-  "free_source": "Steam says paid",
-  "checked_at": "2026-12-10T05:09:38Z"
  },
  "29595": {
   "name": "Dota 2",
@@ -81,5 +59,27 @@
   "free": true,
   "free_source": "IGDB tags it free-to-play",
   "checked_at": "2026-12-10T21:08:41Z"
+ },
+ "32399": {
+  "name": "Counter-Strike",
+  "igdb_id": "",
+  "is_game": true,
+  "on_ps5": false,
+  "first_release": 1069113600,
+  "ps5_release": null,
+  "free": false,
+  "free_source": "no free-to-play signal found",
+  "checked_at": "2026-12-11T10:59:26Z"
+ },
+ "55453844": {
+  "name": "Street Fighter 6",
+  "igdb_id": "191692",
+  "is_game": true,
+  "on_ps5": true,
+  "first_release": 1685664000,
+  "ps5_release": 1685664000,
+  "free": false,
+  "free_source": "Steam says paid",
+  "checked_at": "2026-12-11T10:59:26Z"
  }
 }
