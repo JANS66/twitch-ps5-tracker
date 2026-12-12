@@ -3,18 +3,7 @@
   "name": "Just Chatting",
   "igdb_id": "",
   "is_game": false,
-  "checked_at": "2026-12-11T10:59:26Z"
- },
- "1867279146": {
-  "name": "Grand Theft Auto VI",
-  "igdb_id": "52189",
-  "is_game": true,
-  "on_ps5": true,
-  "first_release": 1795046400,
-  "ps5_release": 1795046400,
-  "free": false,
-  "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-11T10:59:26Z"
+  "checked_at": "2026-12-12T19:25:59Z"
  },
  "21779": {
   "name": "League of Legends",
@@ -25,7 +14,7 @@
   "ps5_release": null,
   "free": true,
   "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-11T10:59:26Z"
+  "checked_at": "2026-12-12T19:25:59Z"
  },
  "516575": {
   "name": "VALORANT",
@@ -37,28 +26,6 @@
   "free": true,
   "free_source": "IGDB tags it free-to-play",
   "checked_at": "2026-12-12T04:00:10Z"
- },
- "32399": {
-  "name": "Counter-Strike",
-  "igdb_id": "",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 1069113600,
-  "ps5_release": null,
-  "free": false,
-  "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-11T10:59:26Z"
- },
- "55453844": {
-  "name": "Street Fighter 6",
-  "igdb_id": "191692",
-  "is_game": true,
-  "on_ps5": true,
-  "first_release": 1685664000,
-  "ps5_release": 1685664000,
-  "free": false,
-  "free_source": "Steam says paid",
-  "checked_at": "2026-12-11T10:59:26Z"
  },
  "1702520304": {
   "name": "Path of Exile 2",
@@ -81,5 +48,38 @@
   "free": true,
   "free_source": "Steam says free",
   "checked_at": "2026-12-12T04:00:10Z"
+ },
+ "18122": {
+  "name": "World of Warcraft",
+  "igdb_id": "123",
+  "is_game": true,
+  "on_ps5": false,
+  "first_release": 1101168000,
+  "ps5_release": null,
+  "free": false,
+  "free_source": "no free-to-play signal found",
+  "checked_at": "2026-12-12T19:25:59Z"
+ },
+ "29595": {
+  "name": "Dota 2",
+  "igdb_id": "",
+  "is_game": true,
+  "on_ps5": false,
+  "first_release": 1373328000,
+  "ps5_release": null,
+  "free": true,
+  "free_source": "IGDB tags it free-to-play",
+  "checked_at": "2026-12-12T19:25:59Z"
+ },
+ "33214": {
+  "name": "Fortnite",
+  "igdb_id": "1905",
+  "is_game": true,
+  "on_ps5": true,
+  "first_release": 1593388800,
+  "ps5_release": 1605139200,
+  "free": true,
+  "free_source": "IGDB tags it free-to-play",
+  "checked_at": "2026-12-12T19:25:59Z"
  }
 }
