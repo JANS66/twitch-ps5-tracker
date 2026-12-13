@@ -16,17 +16,6 @@
   "free_source": "IGDB tags it free-to-play",
   "checked_at": "2026-12-12T19:25:59Z"
  },
- "516575": {
-  "name": "VALORANT",
-  "igdb_id": "126459",
-  "is_game": true,
-  "on_ps5": true,
-  "first_release": 1591056000,
-  "ps5_release": 1718323200,
-  "free": true,
-  "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-12T04:00:10Z"
- },
  "1702520304": {
   "name": "Path of Exile 2",
   "igdb_id": "125642",
@@ -36,18 +25,7 @@
   "ps5_release": 1733443200,
   "free": true,
   "free_source": "Steam says free",
-  "checked_at": "2026-12-12T04:00:10Z"
- },
- "1753787976": {
-  "name": "ROB RUN",
-  "igdb_id": "416015",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 1793750400,
-  "ps5_release": null,
-  "free": true,
-  "free_source": "Steam says free",
-  "checked_at": "2026-12-12T04:00:10Z"
+  "checked_at": "2026-12-13T08:03:36Z"
  },
  "18122": {
   "name": "World of Warcraft",
@@ -81,5 +59,27 @@
   "free": true,
   "free_source": "IGDB tags it free-to-play",
   "checked_at": "2026-12-12T19:25:59Z"
+ },
+ "32399": {
+  "name": "Counter-Strike",
+  "igdb_id": "",
+  "is_game": true,
+  "on_ps5": false,
+  "first_release": 1069113600,
+  "ps5_release": null,
+  "free": false,
+  "free_source": "no free-to-play signal found",
+  "checked_at": "2026-12-13T08:03:36Z"
+ },
+ "1867279146": {
+  "name": "Grand Theft Auto VI",
+  "igdb_id": "52189",
+  "is_game": true,
+  "on_ps5": true,
+  "first_release": 1795046400,
+  "ps5_release": 1795046400,
+  "free": false,
+  "free_source": "no free-to-play signal found",
+  "checked_at": "2026-12-13T08:03:36Z"
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T19:25:59Z",
+ "generated": "2026-12-13T08:03:36Z",
  "top_n": 6,
  "pick": {
   "id": "1867279146",
@@ -63,13 +63,6 @@
      "r": 1
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not a game",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -89,13 +82,6 @@
      "r": 1
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -113,13 +99,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 2
     },
     {
      "id": "21779",
@@ -158,13 +137,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -205,18 +177,18 @@
      "r": 1
     },
     {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 4
     }
    ]
   },
@@ -236,13 +208,6 @@
      "q": true,
      "why": "PS5 · first release 2026-09-25 · paid (Steam says paid)",
      "r": 3
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 4
     }
    ]
   },
@@ -328,18 +293,18 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 4
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -354,18 +319,18 @@
      "r": 2
     },
     {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -378,6 +343,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -437,6 +409,13 @@
      "r": 2
     },
     {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -456,11 +435,11 @@
      "r": 1
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
      "why": "not on PS5",
-     "r": 4
+     "r": 2
     }
    ]
   },
@@ -499,13 +478,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -544,6 +516,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -563,13 +542,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -582,13 +554,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -610,11 +575,11 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
      "why": "not on PS5",
-     "r": 5
+     "r": 6
     }
    ]
   },
@@ -660,13 +625,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
     }
    ]
   },
@@ -726,6 +684,13 @@
      "r": 1
     },
     {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -750,6 +715,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -835,11 +807,11 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
      "why": "not on PS5",
-     "r": 5
+     "r": 4
     },
     {
      "id": "18122",
@@ -868,6 +840,13 @@
      "r": 3
     },
     {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
      "id": "743893402",
      "name": "WARDOGS",
      "q": true,
@@ -894,11 +873,11 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
      "why": "not on PS5",
-     "r": 6
+     "r": 5
     }
    ]
   },
@@ -920,11 +899,11 @@
      "r": 2
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
-     "why": "not released in 2026",
-     "r": 5
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -944,13 +923,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -963,13 +935,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -1041,6 +1006,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     }
    ]
   },
@@ -1060,6 +1032,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -1081,13 +1060,6 @@
      "r": 2
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
-    },
-    {
      "id": "18122",
      "name": "World of Warcraft",
      "q": false,
@@ -1105,13 +1077,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     },
     {
      "id": "21779",
@@ -1183,20 +1148,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -1223,6 +1174,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -1249,6 +1207,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -1275,13 +1240,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -1301,13 +1259,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     },
     {
      "id": "21779",
@@ -1334,13 +1285,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -1400,6 +1344,13 @@
      "r": 1
     },
     {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -1412,13 +1363,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -1447,11 +1391,11 @@
      "r": 3
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
-     "why": "not released in 2026",
-     "r": 6
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -1478,6 +1422,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -1497,20 +1448,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -1537,13 +1474,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -1589,6 +1519,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     }
    ]
   },
@@ -1608,6 +1545,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -1627,13 +1571,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     },
     {
      "id": "18122",
@@ -1667,13 +1604,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -1714,11 +1644,11 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
      "why": "not on PS5",
-     "r": 6
+     "r": 4
     }
    ]
   },
@@ -1738,6 +1668,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     },
     {
      "id": "1478650472",
@@ -1764,6 +1701,13 @@
      "q": true,
      "why": "PS5 · PS5 release 2026-08-28 · paid (Steam says paid)",
      "r": 3
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     },
     {
      "id": "21779",
@@ -1825,13 +1769,6 @@
      "r": 3
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
      "id": "18122",
      "name": "World of Warcraft",
      "q": false,
@@ -1870,6 +1807,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -1889,6 +1833,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     }
    ]
   },
@@ -1908,6 +1859,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     },
     {
      "id": "18122",
@@ -1934,6 +1892,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -2014,13 +1979,6 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 3
-    },
-    {
      "id": "1478650472",
      "name": "Call of Duty: Modern Warfare 4",
      "q": true,
@@ -2045,6 +2003,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "1478650472",
@@ -2078,6 +2043,13 @@
      "q": true,
      "why": "PS5 · PS5 release 2026-08-28 · paid (Steam says paid)",
      "r": 4
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -2123,13 +2095,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -2191,18 +2156,18 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 3
-    },
-    {
      "id": "1478650472",
      "name": "Call of Duty: Modern Warfare 4",
      "q": true,
      "why": "PS5 · first release 2026-10-23 · paid (Steam says paid)",
      "r": 4
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -2229,13 +2194,6 @@
      "q": true,
      "why": "PS5 · first release 2026-10-23 · paid (Steam says paid)",
      "r": 3
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 4
     }
    ]
   },
@@ -2314,13 +2272,6 @@
      "q": true,
      "why": "PS5 · first release 2026-10-23 · paid (Steam says paid)",
      "r": 3
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -2361,6 +2312,13 @@
      "r": 1
     },
     {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -2373,19 +2331,19 @@
      "q": true,
      "why": "PS5 · first release 2026-10-23 · paid (Steam says paid)",
      "r": 4
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
     }
    ]
   },
   {
    "t": "2026-10-24T13:45:41Z",
    "top": [
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -2399,13 +2357,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
     }
    ]
   },
@@ -2427,11 +2378,11 @@
      "r": 2
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
-     "why": "not released in 2026",
-     "r": 5
+     "why": "not on PS5",
+     "r": 3
     }
    ]
   },
@@ -2453,11 +2404,11 @@
      "r": 2
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
-     "why": "not released in 2026",
-     "r": 4
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -2484,13 +2435,6 @@
      "q": true,
      "why": "PS5 · first release 2026-10-23 · paid (Steam says paid)",
      "r": 5
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -2517,13 +2461,6 @@
      "q": true,
      "why": "PS5 · first release 2026-10-23 · paid (Steam says paid)",
      "r": 5
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -2616,18 +2553,18 @@
      "r": 1
     },
     {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 4
     },
     {
      "id": "1478650472",
@@ -2649,18 +2586,18 @@
      "r": 1
     },
     {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
     }
    ]
   },
@@ -2682,18 +2619,11 @@
      "r": 2
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
      "why": "not on PS5",
-     "r": 6
+     "r": 4
     }
    ]
   },
@@ -2713,13 +2643,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -2812,18 +2735,18 @@
      "r": 1
     },
     {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
     },
     {
      "id": "1478650472",
@@ -2852,18 +2775,11 @@
      "r": 2
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
      "why": "not on PS5",
-     "r": 5
+     "r": 3
     }
    ]
   },
@@ -2885,13 +2801,6 @@
      "r": 2
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "1478650472",
      "name": "Call of Duty: Modern Warfare 4",
      "q": true,
@@ -2909,13 +2818,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "21779",
@@ -2977,11 +2879,11 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
      "why": "not on PS5",
-     "r": 5
+     "r": 3
     }
    ]
   },
@@ -2996,11 +2898,11 @@
      "r": 1
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
-     "why": "not released in 2026",
-     "r": 3
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "18122",
@@ -3029,13 +2931,6 @@
      "r": 1
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -3060,13 +2955,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "1478650472",
@@ -3107,13 +2995,6 @@
      "q": true,
      "why": "PS5 · first release 2026-10-23 · paid (Steam says paid)",
      "r": 3
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
     }
    ]
   },
@@ -3128,11 +3009,11 @@
      "r": 1
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
      "why": "not on PS5",
-     "r": 3
+     "r": 2
     },
     {
      "id": "21779",
@@ -3159,13 +3040,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 4
     }
    ]
   },
@@ -3225,6 +3099,13 @@
      "r": 1
     },
     {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -3237,13 +3118,6 @@
      "q": true,
      "why": "PS5 · first release 2026-10-29 · paid (Steam says paid)",
      "r": 4
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
     }
    ]
   },
@@ -3296,13 +3170,6 @@
      "q": true,
      "why": "PS5 · first release 2026-10-29 · paid (Steam says paid)",
      "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -3343,6 +3210,13 @@
      "r": 2
     },
     {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
      "id": "306019403",
      "name": "Phantom Blade Zero",
      "q": true,
@@ -3362,18 +3236,18 @@
      "r": 1
     },
     {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 4
     }
    ]
   },
@@ -3395,11 +3269,11 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
      "why": "not on PS5",
-     "r": 6
+     "r": 5
     }
    ]
   },
@@ -3419,13 +3293,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -3459,6 +3326,13 @@
      "r": 1
     },
     {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -3483,13 +3357,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
     }
    ]
   },
@@ -3566,20 +3433,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
     }
    ]
   },
@@ -3594,25 +3447,11 @@
      "r": 1
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -3632,13 +3471,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -3679,18 +3511,18 @@
      "r": 1
     },
     {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -3710,6 +3542,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -3736,13 +3575,6 @@
      "q": true,
      "why": "PS5 · first release 2026-10-29 · paid (Steam says paid)",
      "r": 5
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -3757,11 +3589,11 @@
      "r": 1
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
-     "why": "not released in 2026",
-     "r": 5
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -3783,18 +3615,18 @@
      "r": 1
     },
     {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
     }
    ]
   },
@@ -3816,11 +3648,11 @@
      "r": 3
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
-     "why": "not released in 2026",
-     "r": 4
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -3842,11 +3674,11 @@
      "r": 2
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
-     "why": "not released in 2026",
-     "r": 3
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -3861,18 +3693,18 @@
      "r": 1
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -3892,6 +3724,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -3918,13 +3757,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -3944,13 +3776,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     },
     {
      "id": "21779",
@@ -3984,13 +3809,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -4043,13 +3861,6 @@
      "q": false,
      "why": "not a game",
      "r": 3
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -4069,13 +3880,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -4095,6 +3899,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -4128,6 +3939,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -4175,13 +3993,6 @@
      "r": 2
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -4206,6 +4017,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     },
     {
      "id": "21779",
@@ -4260,13 +4078,6 @@
      "r": 2
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -4298,13 +4109,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -4324,13 +4128,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -4390,6 +4187,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -4416,13 +4220,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -4449,13 +4246,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -4508,6 +4298,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -4527,13 +4324,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -4595,11 +4385,11 @@
      "r": 3
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
      "why": "not on PS5",
-     "r": 4
+     "r": 6
     }
    ]
   },
@@ -4626,13 +4416,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -4654,13 +4437,6 @@
      "r": 2
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -4672,6 +4448,13 @@
   {
    "t": "2026-11-11T08:41:31Z",
    "top": [
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -4720,11 +4503,11 @@
      "r": 3
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
      "why": "not on PS5",
-     "r": 5
+     "r": 6
     }
    ]
   },
@@ -4744,13 +4527,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     },
     {
      "id": "21779",
@@ -4779,17 +4555,24 @@
      "r": 2
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
-     "why": "not released in 2026",
-     "r": 6
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
   {
    "t": "2026-11-12T12:18:53Z",
    "top": [
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -4831,20 +4614,6 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -4871,13 +4640,6 @@
      "r": 3
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
      "id": "743893402",
      "name": "WARDOGS",
      "q": true,
@@ -4895,6 +4657,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "18122",
@@ -4937,11 +4706,11 @@
      "r": 3
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
      "why": "not on PS5",
-     "r": 6
+     "r": 4
     }
    ]
   },
@@ -4961,13 +4730,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -4987,19 +4749,19 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
   {
    "t": "2026-11-14T09:41:04Z",
    "top": [
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -5020,13 +4782,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
     }
    ]
   },
@@ -5053,13 +4808,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -5079,13 +4827,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     },
     {
      "id": "18122",
@@ -5119,13 +4860,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -5145,13 +4879,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -5178,6 +4905,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     }
    ]
   },
@@ -5199,11 +4933,11 @@
      "r": 2
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
-     "why": "not released in 2026",
-     "r": 4
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -5223,13 +4957,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     },
     {
      "id": "21779",
@@ -5263,13 +4990,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -5291,11 +5011,11 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
      "why": "not on PS5",
-     "r": 5
+     "r": 3
     },
     {
      "id": "21779",
@@ -5322,13 +5042,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     },
     {
      "id": "21779",
@@ -5383,6 +5096,13 @@
      "r": 2
     },
     {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -5407,13 +5127,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -5475,11 +5188,11 @@
      "r": 3
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
      "why": "not on PS5",
-     "r": 4
+     "r": 5
     },
     {
      "id": "21779",
@@ -5520,20 +5233,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -5600,13 +5299,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
     }
    ]
   },
@@ -5673,13 +5365,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -5699,13 +5384,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 3
     },
     {
      "id": "18122",
@@ -5755,6 +5433,13 @@
      "r": 4
     },
     {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
+    },
+    {
      "id": "123184772",
      "name": "EA Sports FC 27",
      "q": true,
@@ -5793,13 +5478,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -5833,13 +5511,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
     }
    ]
   },
@@ -5861,13 +5532,6 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 3
-    },
-    {
      "id": "18122",
      "name": "World of Warcraft",
      "q": false,
@@ -5880,6 +5544,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -5906,20 +5577,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     },
     {
      "id": "21779",
@@ -5960,13 +5617,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -6021,20 +5671,6 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 3
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
      "id": "18122",
      "name": "World of Warcraft",
      "q": false,
@@ -6080,13 +5716,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -6120,13 +5749,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -6160,6 +5782,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -6193,13 +5822,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -6221,6 +5843,13 @@
      "r": 2
     },
     {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -6233,13 +5862,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
     }
    ]
   },
@@ -6273,6 +5895,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -6306,13 +5935,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -6346,6 +5968,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -6433,11 +6062,11 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
      "why": "not on PS5",
-     "r": 4
+     "r": 3
     },
     {
      "id": "18122",
@@ -6485,6 +6114,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -6504,6 +6140,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "18122",
@@ -6537,13 +6180,6 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 3
     },
     {
      "id": "18122",
@@ -6591,13 +6227,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -6610,6 +6239,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "1867279146",
@@ -6692,11 +6328,11 @@
      "r": 4
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
-     "why": "not released in 2026",
-     "r": 5
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -6716,13 +6352,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "18122",
@@ -6751,11 +6380,11 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
      "why": "not on PS5",
-     "r": 3
+     "r": 4
     },
     {
      "id": "18122",
@@ -6782,13 +6411,6 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 3
     },
     {
      "id": "18122",
@@ -6831,13 +6453,6 @@
      "r": 4
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -6855,6 +6470,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "1867279146",
@@ -6909,13 +6531,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -6944,18 +6559,18 @@
      "r": 3
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -6984,18 +6599,18 @@
      "r": 3
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 4
-    },
-    {
      "id": "18122",
      "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -7017,13 +6632,6 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 3
-    },
-    {
      "id": "18122",
      "name": "World of Warcraft",
      "q": false,
@@ -7036,12 +6644,26 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
   {
    "t": "2026-12-04T09:52:23Z",
    "top": [
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -7104,11 +6726,11 @@
      "r": 4
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
      "why": "not on PS5",
-     "r": 5
+     "r": 6
     }
    ]
   },
@@ -7130,13 +6752,6 @@
      "r": 2
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "18122",
      "name": "World of Warcraft",
      "q": false,
@@ -7155,6 +6770,13 @@
   {
    "t": "2026-12-05T09:37:39Z",
    "top": [
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -7182,13 +6804,6 @@
    "t": "2026-12-05T18:33:21Z",
    "top": [
     {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 1
-    },
-    {
      "id": "509658",
      "name": "Just Chatting",
      "q": false,
@@ -7215,26 +6830,12 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
     }
    ]
   },
   {
    "t": "2026-12-06T00:42:19Z",
    "top": [
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 1
-    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -7276,18 +6877,18 @@
      "r": 1
     },
     {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "1867279146",
      "name": "Grand Theft Auto VI",
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     },
     {
      "id": "21779",
@@ -7307,20 +6908,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 3
     },
     {
      "id": "1867279146",
@@ -7356,13 +6943,6 @@
      "r": 2
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "18122",
      "name": "World of Warcraft",
      "q": false,
@@ -7394,13 +6974,6 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "18122",
@@ -7436,25 +7009,11 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -7488,13 +7047,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -7530,11 +7082,11 @@
      "r": 4
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
+     "id": "32399",
+     "name": "Counter-Strike",
      "q": false,
-     "why": "not released in 2026",
-     "r": 5
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -7554,13 +7106,6 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
-    },
-    {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "18122",
@@ -7594,6 +7139,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 3
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     },
     {
      "id": "21779",
@@ -7662,13 +7214,6 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 3
-    },
-    {
      "id": "1867279146",
      "name": "Grand Theft Auto VI",
      "q": true,
@@ -7687,6 +7232,13 @@
   {
    "t": "2026-12-11T10:59:26Z",
    "top": [
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -7780,19 +7332,52 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    }
+   ]
+  },
+  {
+   "t": "2026-12-13T08:03:36Z",
+   "top": [
+    {
+     "id": "509658",
+     "name": "Just Chatting",
+     "q": false,
+     "why": "not a game",
+     "r": 1
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (Steam says free)",
+     "r": 3
+    },
+    {
+     "id": "1867279146",
+     "name": "Grand Theft Auto VI",
+     "q": true,
+     "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
+     "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
      "r": 5
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
+     "id": "21779",
+     "name": "League of Legends",
      "q": false,
-     "why": "not released in 2026",
+     "why": "not on PS5",
      "r": 6
     }
    ]
