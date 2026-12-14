@@ -1,9 +1,9 @@
 {
  "pick": {
-  "id": "1867279146",
-  "name": "Grand Theft Auto VI",
-  "since": "2026-11-19T05:22:33Z",
-  "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)"
+  "id": "1673502163",
+  "name": "Silver Palace",
+  "since": "2026-12-14T12:46:18Z",
+  "why": "PS5 · first release 2026-12-14 · paid (no free-to-play signal found)"
  },
  "pick_history": [
   {
@@ -46,6 +46,12 @@
    "id": "1867279146",
    "name": "Grand Theft Auto VI",
    "from": "2026-11-19T05:22:33Z",
+   "to": "2026-12-14T12:46:18Z"
+  },
+  {
+   "id": "1673502163",
+   "name": "Silver Palace",
+   "from": "2026-12-14T12:46:18Z",
    "to": null
   }
  ],
