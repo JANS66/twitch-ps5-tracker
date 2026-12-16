@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T15:44:02Z",
+ "generated": "2026-12-16T22:50:31Z",
  "top_n": 6,
  "pick": {
   "id": "1867279146",
@@ -118,13 +118,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -137,13 +130,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "21779",
@@ -163,13 +149,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     }
    ]
   },
@@ -196,13 +175,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -222,13 +194,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -241,13 +206,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "123184772",
@@ -267,13 +225,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "21779",
@@ -300,13 +251,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     },
     {
      "id": "18122",
@@ -354,6 +298,13 @@
      "r": 2
     },
     {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -378,13 +329,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -404,13 +348,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -423,13 +360,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "18122",
@@ -451,13 +381,6 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -477,6 +400,13 @@
      "r": 2
     },
     {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 4
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -494,13 +424,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -513,13 +436,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -539,13 +455,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "18122",
@@ -591,13 +500,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -610,13 +512,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -636,13 +531,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     }
    ]
   },
@@ -676,13 +564,6 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "847310440",
      "name": "Valor Mortis",
      "q": true,
@@ -709,13 +590,6 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -733,13 +607,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "18122",
@@ -761,13 +628,6 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "18122",
      "name": "World of Warcraft",
      "q": false,
@@ -780,6 +640,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 6
     }
    ]
   },
@@ -799,13 +666,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -825,13 +685,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -851,13 +704,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     },
     {
      "id": "18122",
@@ -884,13 +730,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     }
    ]
   },
@@ -903,13 +742,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "21779",
@@ -964,13 +796,6 @@
      "r": 3
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
-    },
-    {
      "id": "743893402",
      "name": "WARDOGS",
      "q": true,
@@ -995,13 +820,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -1021,13 +839,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -1047,13 +858,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     }
    ]
   },
@@ -1068,13 +872,6 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -1086,6 +883,13 @@
   {
    "t": "2026-10-16T08:41:54Z",
    "top": [
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -1120,18 +924,18 @@
      "r": 1
     },
     {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 5
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -1151,13 +955,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -1177,13 +974,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -1205,13 +995,6 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "18122",
      "name": "World of Warcraft",
      "q": false,
@@ -1229,13 +1012,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -1264,13 +1040,6 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -1282,6 +1051,13 @@
   {
    "t": "2026-10-17T09:33:05Z",
    "top": [
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -1314,13 +1090,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -1347,13 +1116,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -1380,13 +1142,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -1413,13 +1168,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -1439,13 +1187,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     },
     {
      "id": "21779",
@@ -1472,19 +1213,19 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
   {
    "t": "2026-10-18T06:13:44Z",
    "top": [
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -1524,6 +1265,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 5
     }
    ]
   },
@@ -1602,13 +1350,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -1628,13 +1369,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -1654,13 +1388,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -1687,13 +1414,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     },
     {
      "id": "18122",
@@ -1739,13 +1459,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -1758,13 +1471,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "21779",
@@ -1793,13 +1499,6 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
      "id": "18122",
      "name": "World of Warcraft",
      "q": false,
@@ -1826,18 +1525,18 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 6
     }
    ]
   },
@@ -1904,13 +1603,6 @@
      "r": 3
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -1928,13 +1620,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "1478650472",
@@ -1968,13 +1653,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "1478650472",
@@ -2022,13 +1700,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -2048,13 +1719,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -2067,13 +1731,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "21779",
@@ -2102,13 +1759,6 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -2126,13 +1776,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "21779",
@@ -2168,13 +1811,6 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
      "id": "1478650472",
      "name": "Call of Duty: Modern Warfare 4",
      "q": true,
@@ -2187,6 +1823,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 6
     }
    ]
   },
@@ -2206,6 +1849,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 4
     },
     {
      "id": "1478650472",
@@ -2239,13 +1889,6 @@
      "q": true,
      "why": "PS5 · PS5 release 2026-08-28 · paid (Steam says paid)",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -2272,13 +1915,6 @@
      "q": true,
      "why": "PS5 · PS5 release 2026-08-28 · paid (Steam says paid)",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -2291,13 +1927,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "21779",
@@ -2333,13 +1962,6 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -2364,13 +1986,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "1478650472",
@@ -2439,11 +2054,11 @@
      "r": 3
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "516575",
+     "name": "VALORANT",
      "q": false,
      "why": "not released in 2026",
-     "r": 5
+     "r": 6
     }
    ]
   },
@@ -2472,11 +2087,11 @@
      "r": 3
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "516575",
+     "name": "VALORANT",
      "q": false,
      "why": "not released in 2026",
-     "r": 6
+     "r": 5
     }
    ]
   },
@@ -2498,18 +2113,18 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "1478650472",
      "name": "Call of Duty: Modern Warfare 4",
      "q": true,
      "why": "PS5 · first release 2026-10-23 · paid (Steam says paid)",
      "r": 4
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 6
     }
    ]
   },
@@ -2536,13 +2151,6 @@
      "q": true,
      "why": "PS5 · first release 2026-10-23 · paid (Steam says paid)",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -2564,18 +2172,18 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 6
     }
    ]
   },
@@ -2621,13 +2229,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -2647,13 +2248,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -2673,13 +2267,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -2699,13 +2286,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     },
     {
      "id": "1478650472",
@@ -2734,13 +2314,6 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
      "id": "1478650472",
      "name": "Call of Duty: Modern Warfare 4",
      "q": true,
@@ -2758,13 +2331,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "21779",
@@ -2807,11 +2373,11 @@
      "r": 3
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "516575",
+     "name": "VALORANT",
      "q": false,
      "why": "not released in 2026",
-     "r": 4
+     "r": 6
     }
    ]
   },
@@ -2840,11 +2406,11 @@
      "r": 3
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "516575",
+     "name": "VALORANT",
      "q": false,
      "why": "not released in 2026",
-     "r": 4
+     "r": 5
     }
    ]
   },
@@ -2890,13 +2456,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -2935,13 +2494,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -2963,13 +2515,6 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "1478650472",
      "name": "Call of Duty: Modern Warfare 4",
      "q": true,
@@ -2987,13 +2532,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -3029,18 +2567,18 @@
      "r": 3
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
      "id": "1478650472",
      "name": "Call of Duty: Modern Warfare 4",
      "q": true,
      "why": "PS5 · first release 2026-10-23 · paid (Steam says paid)",
      "r": 5
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 6
     }
    ]
   },
@@ -3060,6 +2598,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 4
     },
     {
      "id": "1478650472",
@@ -3086,13 +2631,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -3114,13 +2652,6 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
      "id": "1478650472",
      "name": "Call of Duty: Modern Warfare 4",
      "q": true,
@@ -3138,13 +2669,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -3180,13 +2704,6 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "1478650472",
      "name": "Call of Duty: Modern Warfare 4",
      "q": true,
@@ -3211,6 +2728,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 6
     }
    ]
   },
@@ -3251,13 +2775,6 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -3284,13 +2801,6 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "1478650472",
      "name": "Call of Duty: Modern Warfare 4",
      "q": true,
@@ -3303,6 +2813,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 6
     }
    ]
   },
@@ -3331,11 +2848,11 @@
      "r": 3
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "516575",
+     "name": "VALORANT",
      "q": false,
      "why": "not released in 2026",
-     "r": 4
+     "r": 5
     }
    ]
   },
@@ -3355,13 +2872,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -3381,13 +2891,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -3409,11 +2912,11 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "516575",
+     "name": "VALORANT",
      "q": false,
      "why": "not released in 2026",
-     "r": 3
+     "r": 6
     }
    ]
   },
@@ -3440,13 +2943,6 @@
      "q": true,
      "why": "PS5 · first release 2026-10-29 · paid (Steam says paid)",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -3473,6 +2969,13 @@
      "q": true,
      "why": "PS5 · first release 2026-10-29 · paid (Steam says paid)",
      "r": 4
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 5
     }
    ]
   },
@@ -3499,6 +3002,13 @@
      "q": true,
      "why": "PS5 · first release 2026-10-29 · paid (Steam says paid)",
      "r": 4
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 5
     }
    ]
   },
@@ -3520,18 +3030,18 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "306019403",
      "name": "Phantom Blade Zero",
      "q": true,
      "why": "PS5 · first release 2026-10-29 · paid (Steam says paid)",
      "r": 4
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 5
     }
    ]
   },
@@ -3544,13 +3054,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "21779",
@@ -3603,13 +3106,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -3631,11 +3127,11 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "516575",
+     "name": "VALORANT",
      "q": false,
      "why": "not released in 2026",
-     "r": 4
+     "r": 3
     }
    ]
   },
@@ -3657,11 +3153,11 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "516575",
+     "name": "VALORANT",
      "q": false,
      "why": "not released in 2026",
-     "r": 3
+     "r": 4
     }
    ]
   },
@@ -3674,13 +3170,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "21779",
@@ -3709,11 +3198,11 @@
      "r": 3
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "516575",
+     "name": "VALORANT",
      "q": false,
      "why": "not released in 2026",
-     "r": 4
+     "r": 5
     }
    ]
   },
@@ -3733,13 +3222,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     }
    ]
   },
@@ -3759,13 +3241,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -3785,13 +3260,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     }
    ]
   },
@@ -3804,13 +3272,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     },
     {
      "id": "21779",
@@ -3837,13 +3298,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -3863,13 +3317,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -3884,18 +3331,18 @@
      "r": 1
     },
     {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -3908,13 +3355,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     },
     {
      "id": "21779",
@@ -3948,6 +3388,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 6
     }
    ]
   },
@@ -3967,13 +3414,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -3986,13 +3426,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "21779",
@@ -4019,13 +3452,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     },
     {
      "id": "21779",
@@ -4071,13 +3497,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -4097,13 +3516,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -4123,13 +3535,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -4149,13 +3554,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -4182,13 +3580,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -4208,13 +3599,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     },
     {
      "id": "21779",
@@ -4274,13 +3658,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -4326,13 +3703,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -4489,13 +3859,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -4626,13 +3989,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -4659,13 +4015,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -4692,13 +4041,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -4751,13 +4093,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -4777,13 +4112,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     },
     {
      "id": "21779",
@@ -4810,13 +4138,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -4850,13 +4171,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -4876,13 +4190,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -4909,13 +4216,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -4949,6 +4249,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 5
     }
    ]
   },
@@ -4975,13 +4282,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -5001,13 +4301,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -5034,13 +4327,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -5069,11 +4355,11 @@
      "r": 4
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "516575",
+     "name": "VALORANT",
      "q": false,
      "why": "not released in 2026",
-     "r": 5
+     "r": 6
     }
    ]
   },
@@ -5093,13 +4379,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -5126,13 +4405,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     },
     {
      "id": "743893402",
@@ -5192,13 +4464,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -5218,13 +4483,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -5244,13 +4502,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -5303,13 +4554,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -5336,13 +4580,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -5369,13 +4606,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -5421,13 +4651,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -5447,13 +4670,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     }
    ]
   },
@@ -5466,13 +4682,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "18122",
@@ -5560,13 +4769,6 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -5619,13 +4821,6 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -5650,13 +4845,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     }
    ]
   },
@@ -5822,13 +5010,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -5989,6 +5170,13 @@
      "r": 2
     },
     {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 3
+    },
+    {
      "id": "18122",
      "name": "World of Warcraft",
      "q": false,
@@ -6126,6 +5314,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 4
     },
     {
      "id": "21779",
@@ -6496,13 +5691,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -6668,6 +5856,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 6
     }
    ]
   },
@@ -6878,6 +6073,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 6
     }
    ]
   },
@@ -6897,6 +6099,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 3
     },
     {
      "id": "18122",
@@ -6944,6 +6153,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 6
     }
    ]
   },
@@ -7201,6 +6417,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 6
     }
    ]
   },
@@ -7352,6 +6575,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 6
     }
    ]
   },
@@ -7524,13 +6754,6 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
      "id": "1867279146",
      "name": "Grand Theft Auto VI",
      "q": true,
@@ -7616,6 +6839,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 6
     }
    ]
   },
@@ -7668,6 +6898,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 3
     },
     {
      "id": "1867279146",
@@ -7788,19 +7025,19 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 4
+    },
+    {
+     "id": "516575",
+     "name": "VALORANT",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 6
     }
    ]
   },
   {
    "t": "2026-12-14T12:46:18Z",
    "top": [
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 1
-    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -7834,13 +7071,6 @@
   {
    "t": "2026-12-15T10:28:37Z",
    "top": [
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 1
-    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -7915,13 +7145,6 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
      "id": "1702520304",
      "name": "Path of Exile 2",
      "q": false,
@@ -7941,12 +7164,52 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    }
+   ]
+  },
+  {
+   "t": "2026-12-16T22:50:31Z",
+   "top": [
+    {
+     "id": "509658",
+     "name": "Just Chatting",
+     "q": false,
+     "why": "not a game",
+     "r": 1
     },
     {
-     "id": "735904419",
-     "name": "ARK: Survival Ascended",
+     "id": "516575",
+     "name": "VALORANT",
      "q": false,
      "why": "not released in 2026",
+     "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 4
+    },
+    {
+     "id": "1867279146",
+     "name": "Grand Theft Auto VI",
+     "q": true,
+     "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
+     "r": 5
+    },
+    {
+     "id": "21779",
+     "name": "League of Legends",
+     "q": false,
+     "why": "not on PS5",
      "r": 6
     }
    ]
