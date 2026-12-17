@@ -3,7 +3,7 @@
   "name": "Just Chatting",
   "igdb_id": "",
   "is_game": false,
-  "checked_at": "2026-12-16T15:44:02Z"
+  "checked_at": "2026-12-17T15:56:03Z"
  },
  "21779": {
   "name": "League of Legends",
@@ -14,7 +14,7 @@
   "ps5_release": null,
   "free": true,
   "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-16T15:44:02Z"
+  "checked_at": "2026-12-17T15:56:03Z"
  },
  "1702520304": {
   "name": "Path of Exile 2",
@@ -27,17 +27,6 @@
   "free_source": "IGDB tags it free-to-play",
   "checked_at": "2026-12-17T09:13:13Z"
  },
- "18122": {
-  "name": "World of Warcraft",
-  "igdb_id": "123",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 1101168000,
-  "ps5_release": null,
-  "free": false,
-  "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-16T15:44:02Z"
- },
  "32982": {
   "name": "Grand Theft Auto V",
   "igdb_id": "1020",
@@ -47,7 +36,7 @@
   "ps5_release": 1741996800,
   "free": false,
   "free_source": "Steam says paid",
-  "checked_at": "2026-12-16T15:44:02Z"
+  "checked_at": "2026-12-17T15:56:03Z"
  },
  "735904419": {
   "name": "ARK: Survival Ascended",
@@ -58,7 +47,7 @@
   "ps5_release": 1701302400,
   "free": false,
   "free_source": "Steam says paid",
-  "checked_at": "2026-12-16T15:44:02Z"
+  "checked_at": "2026-12-17T15:56:03Z"
  },
  "516575": {
   "name": "VALORANT",
