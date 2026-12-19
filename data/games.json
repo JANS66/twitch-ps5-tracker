@@ -3,18 +3,7 @@
   "name": "Just Chatting",
   "igdb_id": "",
   "is_game": false,
-  "checked_at": "2026-12-18T16:05:06Z"
- },
- "21779": {
-  "name": "League of Legends",
-  "igdb_id": "115",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 1256601600,
-  "ps5_release": null,
-  "free": true,
-  "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-18T16:05:06Z"
+  "checked_at": "2026-12-19T19:36:09Z"
  },
  "1702520304": {
   "name": "Path of Exile 2",
@@ -36,7 +25,7 @@
   "ps5_release": 1741996800,
   "free": false,
   "free_source": "Steam says paid",
-  "checked_at": "2026-12-18T16:05:06Z"
+  "checked_at": "2026-12-19T19:36:09Z"
  },
  "18122": {
   "name": "World of Warcraft",
@@ -58,18 +47,7 @@
   "ps5_release": null,
   "free": false,
   "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-18T16:05:06Z"
- },
- "29595": {
-  "name": "Dota 2",
-  "igdb_id": "",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 1373328000,
-  "ps5_release": null,
-  "free": true,
-  "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-18T16:05:06Z"
+  "checked_at": "2026-12-19T19:36:09Z"
  },
  "509672": {
   "name": "IRL",
@@ -131,5 +109,16 @@
   "free": true,
   "free_source": "IGDB tags it free-to-play",
   "checked_at": "2026-12-19T15:58:30Z"
+ },
+ "27471": {
+  "name": "Minecraft",
+  "igdb_id": "135400",
+  "is_game": true,
+  "on_ps5": true,
+  "first_release": 1482105600,
+  "ps5_release": 1718841600,
+  "free": false,
+  "free_source": "no free-to-play signal found",
+  "checked_at": "2026-12-19T19:36:09Z"
  }
 }
