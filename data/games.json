@@ -49,28 +49,6 @@
   "free_source": "no free-to-play signal found",
   "checked_at": "2026-12-19T19:36:09Z"
  },
- "1264310518": {
-  "name": "Marvel Rivals",
-  "igdb_id": "294041",
-  "is_game": true,
-  "on_ps5": true,
-  "first_release": 1733443200,
-  "ps5_release": 1733443200,
-  "free": true,
-  "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-19T00:01:17Z"
- },
- "1753787976": {
-  "name": "ROB RUN",
-  "igdb_id": "416015",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 1793750400,
-  "ps5_release": null,
-  "free": true,
-  "free_source": "Steam says free",
-  "checked_at": "2026-12-19T00:01:17Z"
- },
  "1867279146": {
   "name": "Grand Theft Auto VI",
   "igdb_id": "52189",
@@ -80,7 +58,7 @@
   "ps5_release": 1795046400,
   "free": false,
   "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-19T00:01:17Z"
+  "checked_at": "2026-12-20T01:35:48Z"
  },
  "185530752": {
   "name": "Perceptum",
