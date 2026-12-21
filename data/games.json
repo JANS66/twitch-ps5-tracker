@@ -14,7 +14,7 @@
   "ps5_release": 1733443200,
   "free": true,
   "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-20T13:37:55Z"
+  "checked_at": "2026-12-21T16:29:09Z"
  },
  "1867279146": {
   "name": "Grand Theft Auto VI",
@@ -60,23 +60,6 @@
   "free_source": "IGDB tags it free-to-play",
   "checked_at": "2026-12-21T00:51:42Z"
  },
- "14333696": {
-  "name": "Goose Goose Duck",
-  "igdb_id": "144442",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 1633219200,
-  "ps5_release": null,
-  "free": true,
-  "free_source": "Steam says free",
-  "checked_at": "2026-12-20T07:27:11Z"
- },
- "509663": {
-  "name": "Special Events",
-  "igdb_id": "",
-  "is_game": false,
-  "checked_at": "2026-12-20T13:37:55Z"
- },
  "29595": {
   "name": "Dota 2",
   "igdb_id": "",
@@ -86,7 +69,7 @@
   "ps5_release": null,
   "free": true,
   "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-20T13:37:55Z"
+  "checked_at": "2026-12-21T16:29:09Z"
  },
  "509672": {
   "name": "IRL",
@@ -121,5 +104,16 @@
   "free": false,
   "free_source": "no free-to-play signal found",
   "checked_at": "2026-12-21T06:41:55Z"
+ },
+ "32399": {
+  "name": "Counter-Strike",
+  "igdb_id": "",
+  "is_game": true,
+  "on_ps5": false,
+  "first_release": 1069113600,
+  "ps5_release": null,
+  "free": false,
+  "free_source": "no free-to-play signal found",
+  "checked_at": "2026-12-21T16:29:09Z"
  }
 }
