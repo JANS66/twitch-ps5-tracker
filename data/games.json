@@ -16,17 +16,6 @@
   "free_source": "IGDB tags it free-to-play",
   "checked_at": "2026-12-20T13:37:55Z"
  },
- "18122": {
-  "name": "World of Warcraft",
-  "igdb_id": "123",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 1101168000,
-  "ps5_release": null,
-  "free": false,
-  "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-19T22:40:53Z"
- },
  "1867279146": {
   "name": "Grand Theft Auto VI",
   "igdb_id": "52189",
@@ -58,7 +47,7 @@
   "ps5_release": null,
   "free": true,
   "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-19T22:40:53Z"
+  "checked_at": "2026-12-21T00:51:42Z"
  },
  "33214": {
   "name": "Fortnite",
@@ -69,7 +58,7 @@
   "ps5_release": 1605139200,
   "free": true,
   "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-19T22:40:53Z"
+  "checked_at": "2026-12-21T00:51:42Z"
  },
  "14333696": {
   "name": "Goose Goose Duck",
@@ -104,5 +93,16 @@
   "igdb_id": "",
   "is_game": false,
   "checked_at": "2026-12-20T18:05:24Z"
+ },
+ "1362102608": {
+  "name": "REMATCH",
+  "igdb_id": "325588",
+  "is_game": true,
+  "on_ps5": true,
+  "first_release": 1750291200,
+  "ps5_release": 1750032000,
+  "free": false,
+  "free_source": "Steam says paid",
+  "checked_at": "2026-12-21T00:51:42Z"
  }
 }
