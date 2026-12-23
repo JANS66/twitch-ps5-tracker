@@ -36,7 +36,7 @@
   "ps5_release": null,
   "free": false,
   "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-22T11:54:11Z"
+  "checked_at": "2026-12-23T18:29:55Z"
  },
  "32399": {
   "name": "Counter-Strike",
@@ -48,12 +48,6 @@
   "free": false,
   "free_source": "no free-to-play signal found",
   "checked_at": "2026-12-22T18:35:34Z"
- },
- "509672": {
-  "name": "IRL",
-  "igdb_id": "",
-  "is_game": false,
-  "checked_at": "2026-12-22T11:54:11Z"
  },
  "1867279146": {
   "name": "Grand Theft Auto VI",
@@ -109,5 +103,11 @@
   "free": true,
   "free_source": "IGDB tags it free-to-play",
   "checked_at": "2026-12-23T11:42:20Z"
+ },
+ "509663": {
+  "name": "Special Events",
+  "igdb_id": "",
+  "is_game": false,
+  "checked_at": "2026-12-23T18:29:55Z"
  }
 }
