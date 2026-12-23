@@ -14,7 +14,7 @@
   "ps5_release": 1733443200,
   "free": true,
   "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-22T18:35:34Z"
+  "checked_at": "2026-12-23T23:24:51Z"
  },
  "21779": {
   "name": "League of Legends",
@@ -38,17 +38,6 @@
   "free_source": "no free-to-play signal found",
   "checked_at": "2026-12-23T18:29:55Z"
  },
- "32399": {
-  "name": "Counter-Strike",
-  "igdb_id": "",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 1069113600,
-  "ps5_release": null,
-  "free": false,
-  "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-22T18:35:34Z"
- },
  "1867279146": {
   "name": "Grand Theft Auto VI",
   "igdb_id": "52189",
@@ -58,18 +47,7 @@
   "ps5_release": 1795046400,
   "free": false,
   "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-22T18:35:34Z"
- },
- "33214": {
-  "name": "Fortnite",
-  "igdb_id": "1905",
-  "is_game": true,
-  "on_ps5": true,
-  "first_release": 1593388800,
-  "ps5_release": 1605139200,
-  "free": true,
-  "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-22T18:35:34Z"
+  "checked_at": "2026-12-23T23:24:51Z"
  },
  "14333696": {
   "name": "Goose Goose Duck",
