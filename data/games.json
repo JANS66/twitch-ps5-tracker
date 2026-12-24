@@ -25,7 +25,7 @@
   "ps5_release": null,
   "free": true,
   "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-23T04:17:25Z"
+  "checked_at": "2026-12-24T11:05:59Z"
  },
  "18122": {
   "name": "World of Warcraft",
@@ -48,17 +48,6 @@
   "free": false,
   "free_source": "no free-to-play signal found",
   "checked_at": "2026-12-23T23:24:51Z"
- },
- "14333696": {
-  "name": "Goose Goose Duck",
-  "igdb_id": "144442",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 1633219200,
-  "ps5_release": null,
-  "free": true,
-  "free_source": "Steam says free",
-  "checked_at": "2026-12-23T04:17:25Z"
  },
  "32982": {
   "name": "Grand Theft Auto V",
@@ -109,5 +98,16 @@
   "free": false,
   "free_source": "Steam says paid",
   "checked_at": "2026-12-24T03:33:06Z"
+ },
+ "32399": {
+  "name": "Counter-Strike",
+  "igdb_id": "",
+  "is_game": true,
+  "on_ps5": false,
+  "first_release": 1069113600,
+  "ps5_release": null,
+  "free": false,
+  "free_source": "no free-to-play signal found",
+  "checked_at": "2026-12-24T11:05:59Z"
  }
 }
