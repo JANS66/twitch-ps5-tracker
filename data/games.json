@@ -3,7 +3,7 @@
   "name": "Just Chatting",
   "igdb_id": "",
   "is_game": false,
-  "checked_at": "2026-12-22T23:37:46Z"
+  "checked_at": "2026-12-24T03:33:06Z"
  },
  "1702520304": {
   "name": "Path of Exile 2",
@@ -87,5 +87,27 @@
   "igdb_id": "",
   "is_game": false,
   "checked_at": "2026-12-23T18:29:55Z"
+ },
+ "460630": {
+  "name": "Rainbow Six Siege",
+  "igdb_id": "7360",
+  "is_game": true,
+  "on_ps5": true,
+  "first_release": 1448928000,
+  "ps5_release": 1606780800,
+  "free": true,
+  "free_source": "Steam says free",
+  "checked_at": "2026-12-24T03:33:06Z"
+ },
+ "1760371307": {
+  "name": "VEIN",
+  "igdb_id": "208250",
+  "is_game": true,
+  "on_ps5": false,
+  "first_release": 1761264000,
+  "ps5_release": null,
+  "free": false,
+  "free_source": "Steam says paid",
+  "checked_at": "2026-12-24T03:33:06Z"
  }
 }
