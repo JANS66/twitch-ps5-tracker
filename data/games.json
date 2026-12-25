@@ -38,17 +38,6 @@
   "free_source": "no free-to-play signal found",
   "checked_at": "2026-12-25T02:41:03Z"
  },
- "32982": {
-  "name": "Grand Theft Auto V",
-  "igdb_id": "1020",
-  "is_game": true,
-  "on_ps5": true,
-  "first_release": 1379376000,
-  "ps5_release": 1741996800,
-  "free": false,
-  "free_source": "Steam says paid",
-  "checked_at": "2026-12-24T17:51:50Z"
- },
  "29595": {
   "name": "Dota 2",
   "igdb_id": "",
@@ -58,7 +47,7 @@
   "ps5_release": null,
   "free": true,
   "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-24T17:51:50Z"
+  "checked_at": "2026-12-25T21:50:11Z"
  },
  "32399": {
   "name": "Counter-Strike",
@@ -70,12 +59,6 @@
   "free": false,
   "free_source": "no free-to-play signal found",
   "checked_at": "2026-12-25T16:57:45Z"
- },
- "509672": {
-  "name": "IRL",
-  "igdb_id": "",
-  "is_game": false,
-  "checked_at": "2026-12-24T17:51:50Z"
  },
  "33214": {
   "name": "Fortnite",
@@ -115,5 +98,16 @@
   "free": false,
   "free_source": "Steam says paid",
   "checked_at": "2026-12-25T09:44:16Z"
+ },
+ "18122": {
+  "name": "World of Warcraft",
+  "igdb_id": "123",
+  "is_game": true,
+  "on_ps5": false,
+  "first_release": 1101168000,
+  "ps5_release": null,
+  "free": false,
+  "free_source": "no free-to-play signal found",
+  "checked_at": "2026-12-25T21:50:11Z"
  }
 }
