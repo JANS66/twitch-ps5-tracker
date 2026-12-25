@@ -3,7 +3,7 @@
   "name": "Just Chatting",
   "igdb_id": "",
   "is_game": false,
-  "checked_at": "2026-12-24T03:33:06Z"
+  "checked_at": "2026-12-25T09:44:16Z"
  },
  "1702520304": {
   "name": "Path of Exile 2",
@@ -60,28 +60,6 @@
   "free_source": "IGDB tags it free-to-play",
   "checked_at": "2026-12-24T17:51:50Z"
  },
- "460630": {
-  "name": "Rainbow Six Siege",
-  "igdb_id": "7360",
-  "is_game": true,
-  "on_ps5": true,
-  "first_release": 1448928000,
-  "ps5_release": 1606780800,
-  "free": true,
-  "free_source": "Steam says free",
-  "checked_at": "2026-12-24T03:33:06Z"
- },
- "1760371307": {
-  "name": "VEIN",
-  "igdb_id": "208250",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 1761264000,
-  "ps5_release": null,
-  "free": false,
-  "free_source": "Steam says paid",
-  "checked_at": "2026-12-24T03:33:06Z"
- },
  "32399": {
   "name": "Counter-Strike",
   "igdb_id": "",
@@ -126,5 +104,16 @@
   "free": true,
   "free_source": "Steam says free",
   "checked_at": "2026-12-25T02:41:03Z"
+ },
+ "491487": {
+  "name": "Dead by Daylight",
+  "igdb_id": "18866",
+  "is_game": true,
+  "on_ps5": true,
+  "first_release": 1465862400,
+  "ps5_release": 1605139200,
+  "free": false,
+  "free_source": "Steam says paid",
+  "checked_at": "2026-12-25T09:44:16Z"
  }
 }
