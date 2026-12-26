@@ -27,17 +27,6 @@
   "free_source": "IGDB tags it free-to-play",
   "checked_at": "2026-12-26T19:31:13Z"
  },
- "29595": {
-  "name": "Dota 2",
-  "igdb_id": "",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 1373328000,
-  "ps5_release": null,
-  "free": true,
-  "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-25T21:50:11Z"
- },
  "33214": {
   "name": "Fortnite",
   "igdb_id": "1905",
@@ -48,17 +37,6 @@
   "free": true,
   "free_source": "IGDB tags it free-to-play",
   "checked_at": "2026-12-26T01:57:20Z"
- },
- "18122": {
-  "name": "World of Warcraft",
-  "igdb_id": "123",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 1101168000,
-  "ps5_release": null,
-  "free": false,
-  "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-25T21:50:11Z"
  },
  "33847": {
   "name": "Crime Crackers",
@@ -103,5 +81,27 @@
   "free": false,
   "free_source": "Steam says paid",
   "checked_at": "2026-12-26T15:01:39Z"
+ },
+ "1867279146": {
+  "name": "Grand Theft Auto VI",
+  "igdb_id": "52189",
+  "is_game": true,
+  "on_ps5": true,
+  "first_release": 1795046400,
+  "ps5_release": 1795046400,
+  "free": false,
+  "free_source": "no free-to-play signal found",
+  "checked_at": "2026-12-26T23:16:09Z"
+ },
+ "32399": {
+  "name": "Counter-Strike",
+  "igdb_id": "",
+  "is_game": true,
+  "on_ps5": false,
+  "first_release": 1069113600,
+  "ps5_release": null,
+  "free": false,
+  "free_source": "no free-to-play signal found",
+  "checked_at": "2026-12-26T23:16:09Z"
  }
 }
