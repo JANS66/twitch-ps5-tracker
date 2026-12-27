@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T16:44:58Z",
+ "generated": "2026-12-27T21:13:03Z",
  "top_n": 6,
  "pick": {
   "id": "1867279146",
@@ -191,6 +191,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
+    },
+    {
      "id": "32982",
      "name": "Grand Theft Auto V",
      "q": false,
@@ -255,13 +262,6 @@
      "q": true,
      "why": "PS5 · first release 2026-09-25 · paid (Steam says paid)",
      "r": 3
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 5
     }
    ]
   },
@@ -288,13 +288,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 4
     }
    ]
   },
@@ -321,6 +314,13 @@
      "q": false,
      "why": "not released in 2026",
      "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -340,6 +340,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -451,6 +458,13 @@
      "q": false,
      "why": "not released in 2026",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -498,13 +512,6 @@
      "r": 3
     },
     {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 5
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -529,13 +536,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 5
     },
     {
      "id": "32982",
@@ -588,6 +588,13 @@
      "q": false,
      "why": "not released in 2026",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     }
    ]
   },
@@ -633,13 +640,6 @@
      "q": false,
      "why": "not released in 2026",
      "r": 4
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 5
     },
     {
      "id": "32399",
@@ -796,6 +796,13 @@
      "q": false,
      "why": "not released in 2026",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -815,6 +822,13 @@
      "q": false,
      "why": "not released in 2026",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     },
     {
      "id": "21779",
@@ -914,6 +928,13 @@
      "q": false,
      "why": "not released in 2026",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -940,13 +961,6 @@
      "q": false,
      "why": "not released in 2026",
      "r": 3
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 6
     }
    ]
   },
@@ -999,6 +1013,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -1178,11 +1199,11 @@
      "r": 4
     },
     {
-     "id": "509672",
-     "name": "IRL",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not a game",
-     "r": 6
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -1195,13 +1216,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 4
     },
     {
      "id": "21779",
@@ -1242,13 +1256,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 5
     },
     {
      "id": "32982",
@@ -1315,6 +1322,13 @@
      "q": false,
      "why": "not released in 2026",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -1341,6 +1355,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -1360,13 +1381,6 @@
      "q": false,
      "why": "not released in 2026",
      "r": 3
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 4
     },
     {
      "id": "21779",
@@ -1393,13 +1407,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 6
     }
    ]
   },
@@ -1440,6 +1447,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -1471,6 +1485,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "21779",
@@ -1513,6 +1534,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "32982",
      "name": "Grand Theft Auto V",
      "q": false,
@@ -1530,6 +1558,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "32982",
@@ -1558,6 +1593,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "32982",
      "name": "Grand Theft Auto V",
      "q": false,
@@ -1582,6 +1624,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -1601,13 +1650,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 4
     }
    ]
   },
@@ -1634,6 +1676,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -1646,6 +1695,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "21779",
@@ -1681,6 +1737,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "32399",
      "name": "Counter-Strike",
      "q": false,
@@ -1707,6 +1770,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "32982",
      "name": "Grand Theft Auto V",
      "q": false,
@@ -1724,6 +1794,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "32982",
@@ -1766,11 +1843,11 @@
      "r": 4
     },
     {
-     "id": "509672",
-     "name": "IRL",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not a game",
-     "r": 6
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -1797,13 +1874,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 6
     }
    ]
   },
@@ -1837,13 +1907,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 6
     }
    ]
   },
@@ -1870,6 +1933,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -1889,6 +1959,13 @@
      "q": false,
      "why": "not released in 2026",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -1948,13 +2025,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 5
     }
    ]
   },
@@ -2056,6 +2126,13 @@
      "r": 4
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -2087,6 +2164,13 @@
      "q": true,
      "why": "PS5 · PS5 release 2026-08-28 · paid (Steam says paid)",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     },
     {
      "id": "21779",
@@ -2200,6 +2284,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -2259,6 +2350,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     },
     {
      "id": "1478650472",
@@ -2438,6 +2536,13 @@
      "q": true,
      "why": "PS5 · PS5 release 2026-08-28 · paid (Steam says paid)",
      "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -2464,6 +2569,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -2926,13 +3038,6 @@
      "q": true,
      "why": "PS5 · first release 2026-10-23 · paid (Steam says paid)",
      "r": 4
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 5
     }
    ]
   },
@@ -3426,6 +3531,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     },
     {
      "id": "21779",
@@ -3959,13 +4071,6 @@
      "q": false,
      "why": "not released in 2026",
      "r": 4
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 6
     }
    ]
   },
@@ -3992,13 +4097,6 @@
      "q": false,
      "why": "not released in 2026",
      "r": 3
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 5
     }
    ]
   },
@@ -4018,13 +4116,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 4
     },
     {
      "id": "32982",
@@ -4084,13 +4175,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 6
     }
    ]
   },
@@ -4110,13 +4194,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 3
     },
     {
      "id": "32982",
@@ -4235,13 +4312,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 5
     }
    ]
   },
@@ -4268,13 +4338,6 @@
      "q": false,
      "why": "not released in 2026",
      "r": 4
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 5
     },
     {
      "id": "32399",
@@ -4374,13 +4437,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 6
     }
    ]
   },
@@ -4527,6 +4583,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -4545,6 +4608,13 @@
   {
    "t": "2026-11-05T01:34:27Z",
    "top": [
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -4572,6 +4642,13 @@
    "t": "2026-11-05T08:49:21Z",
    "top": [
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
+    {
      "id": "509658",
      "name": "Just Chatting",
      "q": false,
@@ -4590,6 +4667,13 @@
   {
    "t": "2026-11-05T17:00:13Z",
    "top": [
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -4624,6 +4708,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "509658",
      "name": "Just Chatting",
      "q": false,
@@ -4635,6 +4726,13 @@
   {
    "t": "2026-11-06T03:00:31Z",
    "top": [
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -4654,6 +4752,13 @@
   {
    "t": "2026-11-06T11:15:33Z",
    "top": [
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -4680,6 +4785,13 @@
   {
    "t": "2026-11-06T18:10:22Z",
    "top": [
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -4714,6 +4826,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "509658",
      "name": "Just Chatting",
      "q": false,
@@ -4725,6 +4844,13 @@
   {
    "t": "2026-11-07T02:58:19Z",
    "top": [
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -4744,6 +4870,13 @@
   {
    "t": "2026-11-07T09:41:46Z",
    "top": [
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -4770,6 +4903,13 @@
   {
    "t": "2026-11-07T16:00:04Z",
    "top": [
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -4804,6 +4944,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -4828,6 +4975,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     }
    ]
   },
@@ -4840,6 +4994,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "21779",
@@ -4861,6 +5022,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -4872,6 +5040,13 @@
   {
    "t": "2026-11-08T16:54:39Z",
    "top": [
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -4913,6 +5088,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -4946,6 +5128,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "32982",
      "name": "Grand Theft Auto V",
      "q": false,
@@ -4957,6 +5146,13 @@
   {
    "t": "2026-11-09T06:58:15Z",
    "top": [
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -4982,6 +5178,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "21779",
@@ -5017,6 +5220,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "32982",
      "name": "Grand Theft Auto V",
      "q": false,
@@ -5035,6 +5245,13 @@
   {
    "t": "2026-11-10T07:55:59Z",
    "top": [
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -5067,6 +5284,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "21779",
@@ -5102,6 +5326,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "32982",
      "name": "Grand Theft Auto V",
      "q": false,
@@ -5126,6 +5357,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "32982",
@@ -5161,18 +5399,18 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 6
     }
    ]
   },
@@ -5185,6 +5423,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "21779",
@@ -5220,6 +5465,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "32982",
      "name": "Grand Theft Auto V",
      "q": false,
@@ -5244,6 +5496,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "32982",
@@ -5279,6 +5538,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -5305,6 +5571,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "32982",
      "name": "Grand Theft Auto V",
      "q": false,
@@ -5329,6 +5602,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "32982",
@@ -5364,6 +5644,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -5381,6 +5668,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "21779",
@@ -5416,6 +5710,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "32982",
      "name": "Grand Theft Auto V",
      "q": false,
@@ -5433,6 +5734,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "32982",
@@ -5461,6 +5769,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -5485,6 +5800,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "32982",
@@ -5513,6 +5835,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
+    },
+    {
      "id": "32982",
      "name": "Grand Theft Auto V",
      "q": false,
@@ -5539,6 +5868,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "32982",
      "name": "Grand Theft Auto V",
      "q": false,
@@ -5558,11 +5894,11 @@
      "r": 1
     },
     {
-     "id": "509672",
-     "name": "IRL",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not a game",
-     "r": 4
+     "why": "not on PS5",
+     "r": 3
     }
    ]
   },
@@ -5575,6 +5911,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "21779",
@@ -5610,6 +5953,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "32982",
      "name": "Grand Theft Auto V",
      "q": false,
@@ -5643,6 +5993,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -5662,6 +6019,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -5679,6 +6043,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "32399",
@@ -5707,6 +6078,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "32982",
      "name": "Grand Theft Auto V",
      "q": false,
@@ -5731,6 +6109,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -5759,6 +6144,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "32982",
      "name": "Grand Theft Auto V",
      "q": false,
@@ -5771,13 +6163,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 5
     },
     {
      "id": "21779",
@@ -5797,6 +6182,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "32982",
@@ -5823,6 +6215,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "21779",
@@ -5865,6 +6264,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "32399",
      "name": "Counter-Strike",
      "q": false,
@@ -5898,6 +6304,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -5922,6 +6335,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -5957,6 +6377,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -5988,6 +6415,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -6023,6 +6457,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -6049,6 +6490,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -6073,6 +6521,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -6115,6 +6570,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -6146,6 +6608,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     }
    ]
   },
@@ -6165,6 +6634,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     },
     {
      "id": "21779",
@@ -6200,6 +6676,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -6224,6 +6707,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -6257,6 +6747,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     }
    ]
   },
@@ -6276,6 +6773,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     },
     {
      "id": "21779",
@@ -6304,6 +6808,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -6330,6 +6841,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -6354,6 +6872,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -6387,6 +6912,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -6427,6 +6959,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -6446,6 +6985,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -6481,6 +7027,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -6514,18 +7067,18 @@
      "r": 3
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
      "id": "32399",
      "name": "Counter-Strike",
      "q": false,
      "why": "not on PS5",
      "r": 5
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 6
     }
    ]
   },
@@ -6545,6 +7098,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -6580,6 +7140,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -6613,6 +7180,13 @@
      "r": 3
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -6637,6 +7211,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -6679,6 +7260,13 @@
      "r": 3
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -6703,6 +7291,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     },
     {
      "id": "21779",
@@ -6736,6 +7331,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     }
    ]
   },
@@ -6764,11 +7366,11 @@
      "r": 4
     },
     {
-     "id": "509672",
-     "name": "IRL",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not a game",
-     "r": 6
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -6797,11 +7399,11 @@
      "r": 4
     },
     {
-     "id": "509672",
-     "name": "IRL",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not a game",
-     "r": 6
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -6821,6 +7423,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -6854,6 +7463,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     }
    ]
   },
@@ -6880,6 +7496,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -6899,6 +7522,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     },
     {
      "id": "21779",
@@ -6925,6 +7555,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     },
     {
      "id": "21779",
@@ -6960,6 +7597,13 @@
      "r": 3
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -6986,6 +7630,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -7010,6 +7661,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -7052,6 +7710,13 @@
      "r": 3
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
+    },
+    {
      "id": "32399",
      "name": "Counter-Strike",
      "q": false,
@@ -7076,6 +7741,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     },
     {
      "id": "21779",
@@ -7118,6 +7790,13 @@
      "r": 3
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -7142,6 +7821,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -7177,11 +7863,11 @@
      "r": 2
     },
     {
-     "id": "509672",
-     "name": "IRL",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not a game",
-     "r": 4
+     "why": "not on PS5",
+     "r": 5
     },
     {
      "id": "21779",
@@ -7248,6 +7934,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -7269,11 +7962,11 @@
      "r": 3
     },
     {
-     "id": "509672",
-     "name": "IRL",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not a game",
-     "r": 5
+     "why": "not on PS5",
+     "r": 4
     },
     {
      "id": "21779",
@@ -7333,6 +8026,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -7352,6 +8052,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     },
     {
      "id": "21779",
@@ -7378,6 +8085,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     },
     {
      "id": "21779",
@@ -7411,13 +8125,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 6
     }
    ]
   },
@@ -7437,6 +8144,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     },
     {
      "id": "21779",
@@ -7472,6 +8186,13 @@
      "r": 3
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
      "id": "32399",
      "name": "Counter-Strike",
      "q": false,
@@ -7496,6 +8217,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     },
     {
      "id": "21779",
@@ -7543,6 +8271,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -7555,6 +8290,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "1867279146",
@@ -7581,6 +8323,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "1867279146",
@@ -7614,6 +8363,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "1867279146",
@@ -7673,6 +8429,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     }
    ]
   },
@@ -7699,6 +8462,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     },
     {
      "id": "21779",
@@ -7786,6 +8556,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -7810,6 +8587,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -7836,6 +8620,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -7848,6 +8639,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "1867279146",
@@ -7883,6 +8681,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -7907,6 +8712,13 @@
      "q": false,
      "why": "not released in 2026",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     }
    ]
   },
@@ -7952,6 +8764,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     }
    ]
   },
@@ -7971,6 +8790,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     },
     {
      "id": "21779",
@@ -8030,6 +8856,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -8077,11 +8910,11 @@
      "r": 1
     },
     {
-     "id": "509672",
-     "name": "IRL",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not a game",
-     "r": 3
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -8101,6 +8934,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -8120,6 +8960,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -8141,18 +8988,18 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 5
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 6
     }
    ]
   },
@@ -8238,6 +9085,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -8283,6 +9137,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -8321,13 +9182,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 6
     }
    ]
   },
@@ -8401,11 +9255,11 @@
      "r": 3
     },
     {
-     "id": "509672",
-     "name": "IRL",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not a game",
-     "r": 6
+     "why": "not on PS5",
+     "r": 4
     }
    ]
   },
@@ -8432,13 +9286,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 6
     }
    ]
   },
@@ -8465,6 +9312,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -8484,6 +9338,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     },
     {
      "id": "21779",
@@ -8512,18 +9373,18 @@
      "r": 3
     },
     {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 4
-    },
-    {
      "id": "32399",
      "name": "Counter-Strike",
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -8590,6 +9451,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -8616,6 +9484,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -8668,6 +9543,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -8680,6 +9562,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -8706,6 +9595,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "1867279146",
@@ -8746,6 +9642,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -8765,13 +9668,6 @@
      "q": false,
      "why": "not released in 2026",
      "r": 2
-    },
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 4
     },
     {
      "id": "21779",
@@ -8923,6 +9819,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -8949,6 +9852,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -9034,6 +9944,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -9180,12 +10097,52 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
-    },
+    }
+   ]
+  },
+  {
+   "t": "2026-12-27T21:13:03Z",
+   "top": [
     {
-     "id": "509672",
-     "name": "IRL",
+     "id": "509658",
+     "name": "Just Chatting",
      "q": false,
      "why": "not a game",
+     "r": 1
+    },
+    {
+     "id": "491931",
+     "name": "Escape from Tarkov",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
+     "id": "21779",
+     "name": "League of Legends",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
+    },
+    {
+     "id": "32982",
+     "name": "Grand Theft Auto V",
+     "q": false,
+     "why": "not released in 2026",
      "r": 6
     }
    ]
