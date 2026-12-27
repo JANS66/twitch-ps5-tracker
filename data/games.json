@@ -14,7 +14,7 @@
   "ps5_release": 1733443200,
   "free": true,
   "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-26T08:11:15Z"
+  "checked_at": "2026-12-27T09:42:00Z"
  },
  "21779": {
   "name": "League of Legends",
@@ -37,28 +37,6 @@
   "free": true,
   "free_source": "IGDB tags it free-to-play",
   "checked_at": "2026-12-27T02:42:01Z"
- },
- "33847": {
-  "name": "Crime Crackers",
-  "igdb_id": "45042",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 786412800,
-  "ps5_release": null,
-  "free": false,
-  "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-26T08:11:15Z"
- },
- "513143": {
-  "name": "Teamfight Tactics",
-  "igdb_id": "120176",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 1561507200,
-  "ps5_release": null,
-  "free": false,
-  "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-26T08:11:15Z"
  },
  "32982": {
   "name": "Grand Theft Auto V",
@@ -103,5 +81,16 @@
   "free": false,
   "free_source": "no free-to-play signal found",
   "checked_at": "2026-12-26T23:16:09Z"
+ },
+ "29595": {
+  "name": "Dota 2",
+  "igdb_id": "",
+  "is_game": true,
+  "on_ps5": false,
+  "first_release": 1373328000,
+  "ps5_release": null,
+  "free": true,
+  "free_source": "IGDB tags it free-to-play",
+  "checked_at": "2026-12-27T09:42:00Z"
  }
 }
