@@ -3,7 +3,7 @@
   "name": "Just Chatting",
   "igdb_id": "",
   "is_game": false,
-  "checked_at": "2026-12-26T15:01:39Z"
+  "checked_at": "2026-12-27T16:44:58Z"
  },
  "1702520304": {
   "name": "Path of Exile 2",
@@ -47,7 +47,7 @@
   "ps5_release": 1741996800,
   "free": false,
   "free_source": "Steam says paid",
-  "checked_at": "2026-12-26T15:01:39Z"
+  "checked_at": "2026-12-27T16:44:58Z"
  },
  "491931": {
   "name": "Escape from Tarkov",
@@ -58,7 +58,7 @@
   "ps5_release": null,
   "free": false,
   "free_source": "Steam says paid",
-  "checked_at": "2026-12-26T15:01:39Z"
+  "checked_at": "2026-12-27T16:44:58Z"
  },
  "1867279146": {
   "name": "Grand Theft Auto VI",
@@ -92,5 +92,11 @@
   "free": true,
   "free_source": "IGDB tags it free-to-play",
   "checked_at": "2026-12-27T09:42:00Z"
+ },
+ "509672": {
+  "name": "IRL",
+  "igdb_id": "",
+  "is_game": false,
+  "checked_at": "2026-12-27T16:44:58Z"
  }
 }
