@@ -69,18 +69,7 @@
   "ps5_release": 1795046400,
   "free": false,
   "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-26T23:16:09Z"
- },
- "32399": {
-  "name": "Counter-Strike",
-  "igdb_id": "",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 1069113600,
-  "ps5_release": null,
-  "free": false,
-  "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-26T23:16:09Z"
+  "checked_at": "2026-12-28T01:26:50Z"
  },
  "29595": {
   "name": "Dota 2",
@@ -109,5 +98,16 @@
   "free": false,
   "free_source": "no free-to-play signal found",
   "checked_at": "2026-12-27T21:13:03Z"
+ },
+ "743": {
+  "name": "Chess",
+  "igdb_id": "",
+  "is_game": true,
+  "on_ps5": false,
+  "first_release": 1633132800,
+  "ps5_release": null,
+  "free": false,
+  "free_source": "no free-to-play signal found",
+  "checked_at": "2026-12-28T01:26:50Z"
  }
 }
