@@ -27,17 +27,6 @@
   "free_source": "IGDB tags it free-to-play",
   "checked_at": "2026-12-27T21:13:03Z"
  },
- "33214": {
-  "name": "Fortnite",
-  "igdb_id": "1905",
-  "is_game": true,
-  "on_ps5": true,
-  "first_release": 1593388800,
-  "ps5_release": 1605139200,
-  "free": true,
-  "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-27T02:42:01Z"
- },
  "32982": {
   "name": "Grand Theft Auto V",
   "igdb_id": "1020",
@@ -109,5 +98,11 @@
   "free": false,
   "free_source": "no free-to-play signal found",
   "checked_at": "2026-12-28T01:26:50Z"
+ },
+ "497451": {
+  "name": "Pokémon Sword/Shield",
+  "igdb_id": "",
+  "is_game": false,
+  "checked_at": "2026-12-28T08:34:28Z"
  }
 }
