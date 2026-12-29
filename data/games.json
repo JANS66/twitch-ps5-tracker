@@ -38,12 +38,6 @@
   "free_source": "no free-to-play signal found",
   "checked_at": "2026-12-29T02:42:49Z"
  },
- "497451": {
-  "name": "Pokémon Sword/Shield",
-  "igdb_id": "",
-  "is_game": false,
-  "checked_at": "2026-12-28T08:34:28Z"
- },
  "33214": {
   "name": "Fortnite",
   "igdb_id": "1905",
@@ -76,5 +70,38 @@
   "free": true,
   "free_source": "Steam says free",
   "checked_at": "2026-12-29T02:42:49Z"
+ },
+ "32982": {
+  "name": "Grand Theft Auto V",
+  "igdb_id": "1020",
+  "is_game": true,
+  "on_ps5": true,
+  "first_release": 1379376000,
+  "ps5_release": 1741996800,
+  "free": false,
+  "free_source": "Steam says paid",
+  "checked_at": "2026-12-29T10:18:18Z"
+ },
+ "18122": {
+  "name": "World of Warcraft",
+  "igdb_id": "123",
+  "is_game": true,
+  "on_ps5": false,
+  "first_release": 1101168000,
+  "ps5_release": null,
+  "free": false,
+  "free_source": "no free-to-play signal found",
+  "checked_at": "2026-12-29T10:18:18Z"
+ },
+ "1702520304": {
+  "name": "Path of Exile 2",
+  "igdb_id": "125642",
+  "is_game": true,
+  "on_ps5": true,
+  "first_release": 1796947200,
+  "ps5_release": 1733443200,
+  "free": true,
+  "free_source": "IGDB tags it free-to-play",
+  "checked_at": "2026-12-29T10:18:18Z"
  }
 }
