@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T23:49:38Z",
+ "generated": "2026-12-30T04:27:07Z",
  "top_n": 6,
  "pick": {
   "id": "1867279146",
@@ -7698,13 +7698,6 @@
    "t": "2026-12-12T04:00:10Z",
    "top": [
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (Steam says free)",
-     "r": 1
-    },
-    {
      "id": "509658",
      "name": "Just Chatting",
      "q": false,
@@ -7738,13 +7731,6 @@
      "r": 1
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (Steam says free)",
-     "r": 2
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -7769,13 +7755,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (Steam says free)",
-     "r": 3
     },
     {
      "id": "1867279146",
@@ -7811,13 +7790,6 @@
      "r": 1
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (Steam says free)",
-     "r": 2
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -7849,13 +7821,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
     },
     {
      "id": "21779",
@@ -7891,13 +7856,6 @@
      "r": 2
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
-    },
-    {
      "id": "18122",
      "name": "World of Warcraft",
      "q": false,
@@ -7931,13 +7889,6 @@
      "r": 2
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
-    },
-    {
      "id": "18122",
      "name": "World of Warcraft",
      "q": false,
@@ -7962,13 +7913,6 @@
      "q": false,
      "why": "not released in 2026",
      "r": 2
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
     },
     {
      "id": "21779",
@@ -8004,13 +7948,6 @@
      "r": 3
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 4
-    },
-    {
      "id": "1867279146",
      "name": "Grand Theft Auto VI",
      "q": true,
@@ -8042,13 +7979,6 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
     },
     {
      "id": "18122",
@@ -8084,13 +8014,6 @@
      "r": 2
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
-    },
-    {
      "id": "18122",
      "name": "World of Warcraft",
      "q": false,
@@ -8115,13 +8038,6 @@
      "q": false,
      "why": "not released in 2026",
      "r": 2
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
     },
     {
      "id": "21779",
@@ -8150,13 +8066,6 @@
      "r": 2
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
-    },
-    {
      "id": "18122",
      "name": "World of Warcraft",
      "q": false,
@@ -8183,13 +8092,6 @@
      "r": 2
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
-    },
-    {
      "id": "18122",
      "name": "World of Warcraft",
      "q": false,
@@ -8214,13 +8116,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 2
     },
     {
      "id": "1867279146",
@@ -8256,13 +8151,6 @@
      "r": 2
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -8296,13 +8184,6 @@
      "r": 2
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -8322,13 +8203,6 @@
      "r": 1
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 2
-    },
-    {
      "id": "18122",
      "name": "World of Warcraft",
      "q": false,
@@ -8346,13 +8220,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
     },
     {
      "id": "1867279146",
@@ -8379,13 +8246,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 2
     },
     {
      "id": "1867279146",
@@ -8421,13 +8281,6 @@
      "r": 2
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
-    },
-    {
      "id": "18122",
      "name": "World of Warcraft",
      "q": false,
@@ -8459,13 +8312,6 @@
      "q": false,
      "why": "not released in 2026",
      "r": 2
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
     }
    ]
   },
@@ -8478,13 +8324,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 2
     },
     {
      "id": "1867279146",
@@ -8511,13 +8350,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 2
     },
     {
      "id": "1867279146",
@@ -8553,13 +8385,6 @@
      "r": 1
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 2
-    },
-    {
      "id": "1867279146",
      "name": "Grand Theft Auto VI",
      "q": true,
@@ -8584,13 +8409,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 2
     },
     {
      "id": "1867279146",
@@ -8626,13 +8444,6 @@
      "r": 3
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 4
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -8650,13 +8461,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 4
     }
    ]
   },
@@ -8669,13 +8473,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
     },
     {
      "id": "21779",
@@ -8702,13 +8499,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
     },
     {
      "id": "1867279146",
@@ -8749,13 +8539,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 5
     }
    ]
   },
@@ -8775,13 +8558,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
     }
    ]
   },
@@ -8810,13 +8586,6 @@
      "r": 3
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 4
-    },
-    {
      "id": "18122",
      "name": "World of Warcraft",
      "q": false,
@@ -8834,13 +8603,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 2
     },
     {
      "id": "1867279146",
@@ -8876,13 +8638,6 @@
      "r": 1
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 2
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -8916,13 +8671,6 @@
      "r": 2
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -8947,13 +8695,6 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 4
     },
     {
      "id": "21779",
@@ -8989,13 +8730,6 @@
      "r": 2
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -9029,13 +8763,6 @@
      "r": 2
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 4
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -9053,13 +8780,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
     },
     {
      "id": "21779",
@@ -9086,13 +8806,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 2
     },
     {
      "id": "18122",
@@ -9135,13 +8848,6 @@
      "r": 2
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
-    },
-    {
      "id": "1867279146",
      "name": "Grand Theft Auto VI",
      "q": true,
@@ -9166,13 +8872,6 @@
      "q": false,
      "why": "not released in 2026",
      "r": 2
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 4
     },
     {
      "id": "21779",
@@ -9208,13 +8907,6 @@
      "r": 2
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -9232,13 +8924,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
     },
     {
      "id": "21779",
@@ -9265,13 +8950,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 2
     },
     {
      "id": "21779",
@@ -9307,13 +8985,6 @@
      "r": 2
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -9340,13 +9011,6 @@
      "r": 2
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -9364,13 +9028,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 2
     },
     {
      "id": "21779",
@@ -9397,13 +9054,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 2
     },
     {
      "id": "21779",
@@ -9439,13 +9089,6 @@
      "r": 1
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 2
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -9479,13 +9122,6 @@
      "r": 3
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 4
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -9510,13 +9146,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 3
     },
     {
      "id": "21779",
@@ -9559,13 +9188,6 @@
      "r": 3
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 4
-    },
-    {
      "id": "1867279146",
      "name": "Grand Theft Auto VI",
      "q": true,
@@ -9604,13 +9226,6 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 5
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 6
     }
    ]
   },
@@ -9637,13 +9252,6 @@
      "q": false,
      "why": "not released in 2026",
      "r": 4
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 5
     }
    ]
   },
@@ -9750,13 +9358,6 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 5
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 6
     }
    ]
   },
@@ -9783,13 +9384,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 5
     },
     {
      "id": "21779",
@@ -9898,13 +9492,6 @@
      "r": 4
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 5
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -9936,13 +9523,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
-     "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
-     "r": 4
     },
     {
      "id": "18122",
@@ -9990,12 +9570,52 @@
      "q": false,
      "why": "not released in 2026",
      "r": 5
+    }
+   ]
+  },
+  {
+   "t": "2026-12-30T04:27:07Z",
+   "top": [
+    {
+     "id": "509658",
+     "name": "Just Chatting",
+     "q": false,
+     "why": "not a game",
+     "r": 1
     },
     {
-     "id": "1702520304",
-     "name": "Path of Exile 2",
+     "id": "491931",
+     "name": "Escape from Tarkov",
      "q": false,
-     "why": "free to play (IGDB tags it free-to-play)",
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
+     "id": "1867279146",
+     "name": "Grand Theft Auto VI",
+     "q": true,
+     "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
+     "r": 3
+    },
+    {
+     "id": "21779",
+     "name": "League of Legends",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
+     "id": "32982",
+     "name": "Grand Theft Auto V",
+     "q": false,
+     "why": "not released in 2026",
+     "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
      "r": 6
     }
    ]
