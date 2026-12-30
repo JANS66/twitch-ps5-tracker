@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T12:07:33Z",
+ "generated": "2026-12-30T19:47:33Z",
  "top_n": 6,
  "pick": {
   "id": "1867279146",
@@ -75,13 +75,6 @@
      "r": 1
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not a game",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -99,13 +92,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 3
     },
     {
      "id": "21779",
@@ -127,25 +113,11 @@
      "r": 1
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 2
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -158,13 +130,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "21779",
@@ -184,13 +149,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     }
    ]
   },
@@ -212,11 +170,11 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 6
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -236,20 +194,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -264,13 +208,6 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
      "id": "123184772",
      "name": "EA Sports FC 27",
      "q": true,
@@ -278,11 +215,11 @@
      "r": 3
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "509672",
+     "name": "IRL",
      "q": false,
-     "why": "not on PS5",
-     "r": 4
+     "why": "not a game",
+     "r": 5
     }
    ]
   },
@@ -297,18 +234,18 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 4
     }
    ]
   },
@@ -330,11 +267,11 @@
      "r": 4
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 5
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -354,6 +291,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -366,13 +310,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 4
     },
     {
      "id": "21779",
@@ -399,13 +336,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -425,13 +355,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -446,11 +369,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 3
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -463,13 +386,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -491,6 +407,13 @@
      "r": 2
     },
     {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 5
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -510,18 +433,11 @@
      "r": 1
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "509672",
+     "name": "IRL",
      "q": false,
-     "why": "not on PS5",
-     "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
+     "why": "not a game",
+     "r": 5
     }
    ]
   },
@@ -534,13 +450,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -562,11 +471,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 2
+     "why": "not on PS5",
+     "r": 4
     }
    ]
   },
@@ -607,11 +516,11 @@
      "r": 3
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "509672",
+     "name": "IRL",
      "q": false,
-     "why": "not released in 2026",
-     "r": 4
+     "why": "not a game",
+     "r": 5
     }
    ]
   },
@@ -624,13 +533,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -650,13 +552,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     }
    ]
   },
@@ -676,13 +571,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
     }
    ]
   },
@@ -695,13 +583,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "847310440",
@@ -730,25 +611,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 5
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
     }
    ]
   },
@@ -763,11 +630,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 2
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -782,11 +649,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 3
+     "why": "not on PS5",
+     "r": 4
     },
     {
      "id": "21779",
@@ -813,13 +680,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -839,13 +699,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -867,11 +720,11 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 4
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -893,11 +746,11 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "509672",
+     "name": "IRL",
      "q": false,
-     "why": "not released in 2026",
-     "r": 3
+     "why": "not a game",
+     "r": 6
     }
    ]
   },
@@ -910,13 +763,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "21779",
@@ -945,11 +791,11 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 5
+     "r": 6
     }
    ]
   },
@@ -969,13 +815,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     },
     {
      "id": "743893402",
@@ -1002,20 +841,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
     }
    ]
   },
@@ -1035,13 +860,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -1061,13 +879,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     }
    ]
   },
@@ -1080,13 +891,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "21779",
@@ -1113,6 +917,20 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 6
     }
    ]
   },
@@ -1127,18 +945,18 @@
      "r": 1
     },
     {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 4
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 5
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -1160,11 +978,11 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "509672",
+     "name": "IRL",
      "q": false,
-     "why": "not released in 2026",
-     "r": 6
+     "why": "not a game",
+     "r": 5
     }
    ]
   },
@@ -1184,13 +1002,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -1212,11 +1023,11 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 3
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -1231,25 +1042,18 @@
      "r": 1
     },
     {
-     "id": "509663",
-     "name": "Special Events",
-     "q": false,
-     "why": "not a game",
-     "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -1264,11 +1068,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "509672",
+     "name": "IRL",
      "q": false,
-     "why": "not released in 2026",
-     "r": 3
+     "why": "not a game",
+     "r": 4
     },
     {
      "id": "21779",
@@ -1295,6 +1099,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 6
     }
    ]
   },
@@ -1314,20 +1125,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -1342,18 +1139,18 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -1368,18 +1165,18 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -1401,11 +1198,11 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 5
+     "why": "not on PS5",
+     "r": 3
     }
    ]
   },
@@ -1420,11 +1217,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 4
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "21779",
@@ -1446,11 +1243,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 4
+     "why": "not on PS5",
+     "r": 2
     }
    ]
   },
@@ -1470,6 +1267,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -1489,6 +1293,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 4
     }
    ]
   },
@@ -1508,6 +1319,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -1520,6 +1338,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "21779",
@@ -1548,11 +1373,11 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 6
+     "why": "not on PS5",
+     "r": 3
     }
    ]
   },
@@ -1567,18 +1392,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 5
+     "r": 2
     }
    ]
   },
@@ -1593,11 +1411,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 3
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "21779",
@@ -1626,11 +1444,18 @@
      "r": 3
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 4
+     "why": "not on PS5",
+     "r": 5
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 6
     }
    ]
   },
@@ -1650,6 +1475,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 6
     }
    ]
   },
@@ -1671,11 +1503,11 @@
      "r": 3
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "509672",
+     "name": "IRL",
      "q": false,
-     "why": "not released in 2026",
-     "r": 4
+     "why": "not a game",
+     "r": 6
     }
    ]
   },
@@ -1690,18 +1522,18 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -1716,11 +1548,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 2
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -1740,13 +1572,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -1775,11 +1600,11 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "509672",
+     "name": "IRL",
      "q": false,
-     "why": "not on PS5",
-     "r": 6
+     "why": "not a game",
+     "r": 5
     }
    ]
   },
@@ -1827,13 +1652,6 @@
      "r": 3
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -1853,18 +1671,18 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
      "id": "1478650472",
      "name": "Call of Duty: Modern Warfare 4",
      "q": true,
      "why": "PS5 · PS5 release 2026-08-28 · paid (Steam says paid)",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     },
     {
      "id": "21779",
@@ -1886,18 +1704,18 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
      "id": "1478650472",
      "name": "Call of Duty: Modern Warfare 4",
      "q": true,
      "why": "PS5 · PS5 release 2026-08-28 · paid (Steam says paid)",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     },
     {
      "id": "21779",
@@ -1931,13 +1749,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -1957,13 +1768,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -1978,18 +1782,18 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -2002,13 +1806,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -2030,18 +1827,18 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     },
     {
      "id": "1478650472",
@@ -2061,13 +1858,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "1478650472",
@@ -2103,13 +1893,6 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 3
-    },
-    {
      "id": "1478650472",
      "name": "Call of Duty: Modern Warfare 4",
      "q": true,
@@ -2141,13 +1924,6 @@
      "q": true,
      "why": "PS5 · PS5 release 2026-08-28 · paid (Steam says paid)",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -2174,13 +1950,6 @@
      "q": true,
      "why": "PS5 · PS5 release 2026-08-28 · paid (Steam says paid)",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -2195,13 +1964,6 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -2214,6 +1976,13 @@
      "q": true,
      "why": "PS5 · PS5 release 2026-08-28 · paid (Steam says paid)",
      "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -2228,18 +1997,18 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -2252,13 +2021,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "1478650472",
@@ -2294,13 +2056,6 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 3
-    },
-    {
      "id": "1478650472",
      "name": "Call of Duty: Modern Warfare 4",
      "q": true,
@@ -2332,20 +2087,6 @@
      "q": true,
      "why": "PS5 · first release 2026-10-23 · paid (Steam says paid)",
      "r": 3
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -2372,13 +2113,6 @@
      "q": true,
      "why": "PS5 · first release 2026-10-23 · paid (Steam says paid)",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -2398,13 +2132,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "1478650472",
@@ -2438,13 +2165,6 @@
      "q": true,
      "why": "PS5 · first release 2026-10-23 · paid (Steam says paid)",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -2464,13 +2184,6 @@
      "q": true,
      "why": "PS5 · first release 2026-10-23 · paid (Steam says paid)",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -2504,13 +2217,6 @@
      "q": true,
      "why": "PS5 · first release 2026-10-23 · paid (Steam says paid)",
      "r": 4
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
     }
    ]
   },
@@ -2530,20 +2236,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -2563,13 +2255,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -2589,13 +2274,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -2615,13 +2293,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     },
     {
      "id": "1478650472",
@@ -2650,13 +2321,6 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
      "id": "1478650472",
      "name": "Call of Duty: Modern Warfare 4",
      "q": true,
@@ -2676,13 +2340,6 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -2695,6 +2352,13 @@
      "q": true,
      "why": "PS5 · first release 2026-10-23 · paid (Steam says paid)",
      "r": 4
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 5
     }
    ]
   },
@@ -2721,13 +2385,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -2754,13 +2411,6 @@
      "q": true,
      "why": "PS5 · first release 2026-10-23 · paid (Steam says paid)",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -2780,13 +2430,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 4
     },
     {
      "id": "1478650472",
@@ -2813,20 +2456,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -2846,13 +2475,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
     }
    ]
   },
@@ -2872,13 +2494,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -2900,13 +2515,6 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "1478650472",
      "name": "Call of Duty: Modern Warfare 4",
      "q": true,
@@ -2924,13 +2532,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -2966,13 +2567,6 @@
      "r": 3
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
      "id": "1478650472",
      "name": "Call of Duty: Modern Warfare 4",
      "q": true,
@@ -2999,13 +2593,6 @@
      "r": 3
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
-    },
-    {
      "id": "1478650472",
      "name": "Call of Duty: Modern Warfare 4",
      "q": true,
@@ -3030,20 +2617,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -3065,13 +2638,6 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
      "id": "1478650472",
      "name": "Call of Duty: Modern Warfare 4",
      "q": true,
@@ -3089,13 +2655,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -3131,13 +2690,6 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "1478650472",
      "name": "Call of Duty: Modern Warfare 4",
      "q": true,
@@ -3162,13 +2714,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
     }
    ]
   },
@@ -3181,6 +2726,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     },
     {
      "id": "21779",
@@ -3200,13 +2752,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "21779",
@@ -3233,13 +2778,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "1478650472",
@@ -3280,20 +2818,6 @@
      "q": true,
      "why": "PS5 · first release 2026-10-23 · paid (Steam says paid)",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
     }
    ]
   },
@@ -3308,25 +2832,11 @@
      "r": 1
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -3346,20 +2856,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -3379,13 +2875,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     }
    ]
   },
@@ -3412,13 +2901,6 @@
      "q": true,
      "why": "PS5 · first release 2026-10-29 · paid (Steam says paid)",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -3445,13 +2927,6 @@
      "q": true,
      "why": "PS5 · first release 2026-10-29 · paid (Steam says paid)",
      "r": 4
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
     }
    ]
   },
@@ -3499,13 +2974,6 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "306019403",
      "name": "Phantom Blade Zero",
      "q": true,
@@ -3523,13 +2991,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "21779",
@@ -3589,20 +3050,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -3622,20 +3069,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
     }
    ]
   },
@@ -3655,13 +3088,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     }
    ]
   },
@@ -3674,13 +3100,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "21779",
@@ -3709,11 +3128,11 @@
      "r": 3
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "509672",
+     "name": "IRL",
      "q": false,
-     "why": "not released in 2026",
-     "r": 4
+     "why": "not a game",
+     "r": 6
     }
    ]
   },
@@ -3735,18 +3154,11 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "509672",
+     "name": "IRL",
      "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
+     "why": "not a game",
+     "r": 5
     }
    ]
   },
@@ -3768,11 +3180,11 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "509672",
+     "name": "IRL",
      "q": false,
-     "why": "not released in 2026",
-     "r": 5
+     "why": "not a game",
+     "r": 4
     }
    ]
   },
@@ -3792,13 +3204,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     }
    ]
   },
@@ -3813,18 +3218,18 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 6
     }
    ]
   },
@@ -3846,18 +3251,11 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "509672",
+     "name": "IRL",
      "q": false,
-     "why": "not released in 2026",
-     "r": 5
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
+     "why": "not a game",
+     "r": 3
     }
    ]
   },
@@ -3872,25 +3270,11 @@
      "r": 1
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -3910,13 +3294,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -3929,13 +3306,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     },
     {
      "id": "21779",
@@ -3969,6 +3339,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 5
     }
    ]
   },
@@ -3990,11 +3367,11 @@
      "r": 3
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "509672",
+     "name": "IRL",
      "q": false,
-     "why": "not released in 2026",
-     "r": 4
+     "why": "not a game",
+     "r": 5
     }
    ]
   },
@@ -4007,13 +3384,6 @@
      "q": false,
      "why": "not a game",
      "r": 1
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
     },
     {
      "id": "21779",
@@ -4042,13 +3412,6 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -4075,11 +3438,11 @@
      "r": 3
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "509672",
+     "name": "IRL",
      "q": false,
-     "why": "not on PS5",
-     "r": 5
+     "why": "not a game",
+     "r": 6
     }
    ]
   },
@@ -4099,13 +3462,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -4125,13 +3481,6 @@
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
     }
    ]
   },
@@ -4151,13 +3500,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -4177,13 +3519,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -4198,18 +3533,18 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -4217,18 +3552,18 @@
    "t": "2026-11-05T01:34:27Z",
    "top": [
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
+    {
      "id": "509658",
      "name": "Just Chatting",
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     },
     {
      "id": "21779",
@@ -4242,6 +3577,13 @@
   {
    "t": "2026-11-05T08:49:21Z",
    "top": [
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -4262,6 +3604,13 @@
    "t": "2026-11-05T17:00:13Z",
    "top": [
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
+    {
      "id": "509658",
      "name": "Just Chatting",
      "q": false,
@@ -4274,13 +3623,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -4295,6 +3637,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "509658",
      "name": "Just Chatting",
      "q": false,
@@ -4307,24 +3656,31 @@
    "t": "2026-11-06T03:00:31Z",
    "top": [
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
+    {
      "id": "509658",
      "name": "Just Chatting",
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
   {
    "t": "2026-11-06T11:15:33Z",
    "top": [
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -4344,6 +3700,13 @@
   {
    "t": "2026-11-06T18:10:22Z",
    "top": [
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -4371,6 +3734,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "509658",
      "name": "Just Chatting",
      "q": false,
@@ -4382,6 +3752,13 @@
   {
    "t": "2026-11-07T02:58:19Z",
    "top": [
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -4402,18 +3779,18 @@
    "t": "2026-11-07T09:41:46Z",
    "top": [
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
+    {
      "id": "509658",
      "name": "Just Chatting",
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "509663",
-     "name": "Special Events",
-     "q": false,
-     "why": "not a game",
-     "r": 4
     },
     {
      "id": "21779",
@@ -4428,6 +3805,13 @@
    "t": "2026-11-07T16:00:04Z",
    "top": [
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
+    {
      "id": "509658",
      "name": "Just Chatting",
      "q": false,
@@ -4440,13 +3824,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -4459,6 +3836,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "21779",
@@ -4485,6 +3869,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     }
    ]
   },
@@ -4497,6 +3888,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "21779",
@@ -4518,6 +3916,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -4529,6 +3934,13 @@
   {
    "t": "2026-11-08T16:54:39Z",
    "top": [
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -4542,13 +3954,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -4563,18 +3968,18 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -4596,17 +4001,24 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 5
+     "why": "not on PS5",
+     "r": 3
     }
    ]
   },
   {
    "t": "2026-11-09T06:58:15Z",
    "top": [
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -4634,18 +4046,18 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -4660,11 +4072,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 4
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "21779",
@@ -4679,18 +4091,18 @@
    "t": "2026-11-10T07:55:59Z",
    "top": [
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 1
+    },
+    {
      "id": "509658",
      "name": "Just Chatting",
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "21779",
@@ -4712,25 +4124,18 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -4745,11 +4150,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 3
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "21779",
@@ -4771,11 +4176,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 3
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "21779",
@@ -4797,11 +4202,25 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 6
     }
    ]
   },
@@ -4816,25 +4235,18 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
     }
    ]
   },
@@ -4849,11 +4261,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 3
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "21779",
@@ -4875,11 +4287,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 4
+     "why": "not on PS5",
+     "r": 2
     }
    ]
   },
@@ -4894,18 +4306,18 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
     }
    ]
   },
@@ -4920,18 +4332,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 4
+     "r": 2
     },
     {
      "id": "21779",
@@ -4953,11 +4358,11 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 5
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "743893402",
@@ -4979,6 +4384,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -4998,25 +4410,18 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 5
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
     }
    ]
   },
@@ -5031,11 +4436,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 4
+     "why": "not on PS5",
+     "r": 2
     }
    ]
   },
@@ -5050,11 +4455,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 5
+     "why": "not on PS5",
+     "r": 2
     }
    ]
   },
@@ -5069,18 +4474,18 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 5
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
     }
    ]
   },
@@ -5102,11 +4507,11 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 6
+     "why": "not on PS5",
+     "r": 3
     }
    ]
   },
@@ -5128,18 +4533,11 @@
      "r": 2
     },
     {
-     "id": "509663",
-     "name": "Special Events",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not a game",
-     "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -5161,11 +4559,11 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 4
+     "why": "not on PS5",
+     "r": 3
     }
    ]
   },
@@ -5178,6 +4576,20 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 4
     }
    ]
   },
@@ -5192,18 +4604,18 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -5218,18 +4630,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
-     "id": "509663",
-     "name": "Special Events",
-     "q": false,
-     "why": "not a game",
-     "r": 5
+     "why": "not on PS5",
+     "r": 2
     }
    ]
   },
@@ -5244,11 +4649,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 2
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -5270,6 +4675,13 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -5289,11 +4701,11 @@
      "r": 1
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 5
+     "r": 2
     },
     {
      "id": "21779",
@@ -5315,11 +4727,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 3
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "21779",
@@ -5339,6 +4751,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -5367,11 +4786,18 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 3
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 5
     },
     {
      "id": "21779",
@@ -5393,11 +4819,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 3
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "491931",
@@ -5417,6 +4843,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "21779",
@@ -5459,11 +4892,11 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 4
+     "r": 3
     },
     {
      "id": "21779",
@@ -5492,18 +4925,18 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
     }
    ]
   },
@@ -5523,6 +4956,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -5558,25 +4998,18 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -5596,6 +5029,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -5631,6 +5071,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -5657,11 +5104,11 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 3
+     "r": 4
     },
     {
      "id": "21779",
@@ -5688,6 +5135,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -5723,6 +5177,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -5756,11 +5217,11 @@
      "r": 3
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 5
+     "r": 4
     }
    ]
   },
@@ -5782,11 +5243,11 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 3
+     "r": 4
     },
     {
      "id": "21779",
@@ -5815,11 +5276,11 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 4
+     "r": 3
     },
     {
      "id": "21779",
@@ -5846,6 +5307,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -5879,6 +5347,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     }
    ]
   },
@@ -5900,11 +5375,11 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 3
+     "r": 5
     },
     {
      "id": "21779",
@@ -5933,6 +5408,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -5957,6 +5439,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -5985,6 +5474,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -6009,6 +5505,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -6044,11 +5547,11 @@
      "r": 4
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 6
+     "r": 5
     }
    ]
   },
@@ -6068,6 +5571,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -6094,6 +5604,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -6127,6 +5644,20 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 6
     }
    ]
   },
@@ -6148,18 +5679,18 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -6179,6 +5710,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -6207,11 +5745,11 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 4
+     "r": 5
     },
     {
      "id": "21779",
@@ -6240,6 +5778,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -6264,6 +5809,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     },
     {
      "id": "21779",
@@ -6292,11 +5844,11 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 3
+     "r": 4
     },
     {
      "id": "21779",
@@ -6330,6 +5882,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     }
    ]
   },
@@ -6344,18 +5903,25 @@
      "r": 1
     },
     {
-     "id": "509663",
-     "name": "Special Events",
-     "q": false,
-     "why": "not a game",
-     "r": 2
-    },
-    {
      "id": "1867279146",
      "name": "Grand Theft Auto VI",
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 6
     }
    ]
   },
@@ -6377,18 +5943,25 @@
      "r": 2
     },
     {
-     "id": "509663",
-     "name": "Special Events",
-     "q": false,
-     "why": "not a game",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 6
     }
    ]
   },
@@ -6408,6 +5981,13 @@
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -6436,11 +6016,11 @@
      "r": 2
     },
     {
-     "id": "509663",
-     "name": "Special Events",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not a game",
-     "r": 5
+     "why": "not on PS5",
+     "r": 4
     }
    ]
   },
@@ -6462,11 +6042,11 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 3
+     "r": 5
     }
    ]
   },
@@ -6488,11 +6068,11 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 3
+     "r": 4
     },
     {
      "id": "21779",
@@ -6521,6 +6101,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -6545,6 +6132,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     },
     {
      "id": "21779",
@@ -6573,6 +6167,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -6597,6 +6198,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -6632,11 +6240,11 @@
      "r": 3
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 4
+     "r": 5
     }
    ]
   },
@@ -6658,11 +6266,11 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 3
+     "r": 4
     },
     {
      "id": "21779",
@@ -6691,6 +6299,13 @@
      "r": 3
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -6717,18 +6332,18 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
     }
    ]
   },
@@ -6748,6 +6363,20 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     },
     {
      "id": "21779",
@@ -6809,11 +6438,11 @@
      "r": 4
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 6
+     "r": 5
     }
    ]
   },
@@ -6833,6 +6462,20 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 5
     },
     {
      "id": "21779",
@@ -6880,13 +6523,6 @@
      "r": 1
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 3
-    },
-    {
      "id": "1867279146",
      "name": "Grand Theft Auto VI",
      "q": true,
@@ -6894,11 +6530,11 @@
      "r": 4
     },
     {
-     "id": "509663",
-     "name": "Special Events",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not a game",
-     "r": 6
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -6918,6 +6554,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     },
     {
      "id": "21779",
@@ -6946,6 +6589,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -6972,18 +6622,18 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 6
     }
    ]
   },
@@ -7003,6 +6653,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     },
     {
      "id": "21779",
@@ -7036,6 +6693,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     }
    ]
   },
@@ -7057,6 +6721,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -7076,13 +6747,6 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
      "id": "1867279146",
      "name": "Grand Theft Auto VI",
      "q": true,
@@ -7095,6 +6759,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -7107,6 +6778,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
     },
     {
      "id": "1867279146",
@@ -7135,11 +6813,11 @@
      "r": 1
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 3
+     "r": 2
     },
     {
      "id": "1867279146",
@@ -7168,6 +6846,13 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "1867279146",
      "name": "Grand Theft Auto VI",
      "q": true,
@@ -7186,6 +6871,13 @@
   {
    "t": "2026-12-12T04:00:10Z",
    "top": [
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (Steam says free)",
+     "r": 1
+    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -7220,6 +6912,13 @@
      "r": 1
     },
     {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (Steam says free)",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -7227,11 +6926,11 @@
      "r": 3
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 5
+     "r": 4
     }
    ]
   },
@@ -7246,11 +6945,25 @@
      "r": 1
     },
     {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (Steam says free)",
+     "r": 3
+    },
+    {
      "id": "1867279146",
      "name": "Grand Theft Auto VI",
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     },
     {
      "id": "21779",
@@ -7272,6 +6985,13 @@
      "r": 1
     },
     {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (Steam says free)",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -7291,18 +7011,18 @@
    "t": "2026-12-14T12:46:18Z",
    "top": [
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 1
-    },
-    {
      "id": "509658",
      "name": "Just Chatting",
      "q": false,
      "why": "not a game",
      "r": 2
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
     },
     {
      "id": "21779",
@@ -7324,13 +7044,6 @@
    "t": "2026-12-15T10:28:37Z",
    "top": [
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 1
-    },
-    {
      "id": "509658",
      "name": "Just Chatting",
      "q": false,
@@ -7338,11 +7051,18 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 4
+     "r": 5
     },
     {
      "id": "21779",
@@ -7369,6 +7089,20 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -7383,11 +7117,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
      "q": false,
-     "why": "not released in 2026",
-     "r": 2
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
     },
     {
      "id": "21779",
@@ -7395,6 +7129,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -7407,6 +7148,20 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 4
     },
     {
      "id": "1867279146",
@@ -7442,6 +7197,20 @@
      "r": 2
     },
     {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -7461,18 +7230,18 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
      "q": false,
-     "why": "not released in 2026",
-     "r": 2
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 6
+     "r": 4
     }
    ]
   },
@@ -7487,11 +7256,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
      "q": false,
-     "why": "not released in 2026",
-     "r": 2
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
     },
     {
      "id": "21779",
@@ -7499,13 +7268,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
     }
    ]
   },
@@ -7525,6 +7287,20 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     }
    ]
   },
@@ -7546,6 +7322,20 @@
      "r": 2
     },
     {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -7563,6 +7353,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 2
     },
     {
      "id": "1867279146",
@@ -7591,11 +7388,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
      "q": false,
-     "why": "not released in 2026",
-     "r": 2
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
     },
     {
      "id": "21779",
@@ -7603,6 +7400,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -7617,11 +7421,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
      "q": false,
-     "why": "not released in 2026",
-     "r": 2
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
     },
     {
      "id": "21779",
@@ -7629,13 +7433,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
     }
    ]
   },
@@ -7650,11 +7447,25 @@
      "r": 1
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 2
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 6
+     "r": 5
     }
    ]
   },
@@ -7669,11 +7480,25 @@
      "r": 1
     },
     {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
+    },
+    {
      "id": "1867279146",
      "name": "Grand Theft Auto VI",
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -7688,11 +7513,25 @@
      "r": 1
     },
     {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 2
+    },
+    {
      "id": "1867279146",
      "name": "Grand Theft Auto VI",
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -7707,11 +7546,18 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
      "q": false,
-     "why": "not released in 2026",
-     "r": 2
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     },
     {
      "id": "21779",
@@ -7719,6 +7565,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 6
     }
    ]
   },
@@ -7733,18 +7586,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
      "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
     }
    ]
   },
@@ -7759,18 +7605,18 @@
      "r": 1
     },
     {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 2
+    },
+    {
      "id": "1867279146",
      "name": "Grand Theft Auto VI",
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 3
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -7785,6 +7631,13 @@
      "r": 1
     },
     {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 2
+    },
+    {
      "id": "1867279146",
      "name": "Grand Theft Auto VI",
      "q": true,
@@ -7797,6 +7650,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -7809,6 +7669,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 2
     },
     {
      "id": "1867279146",
@@ -7837,11 +7704,25 @@
      "r": 1
     },
     {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 2
+    },
+    {
      "id": "1867279146",
      "name": "Grand Theft Auto VI",
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -7856,25 +7737,11 @@
      "r": 1
     },
     {
-     "id": "509663",
-     "name": "Special Events",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
      "q": false,
-     "why": "not a game",
-     "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 4
     },
     {
      "id": "21779",
@@ -7896,11 +7763,18 @@
      "r": 1
     },
     {
-     "id": "509663",
-     "name": "Special Events",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 4
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
      "q": false,
      "why": "not a game",
-     "r": 2
+     "r": 6
     }
    ]
   },
@@ -7915,11 +7789,11 @@
      "r": 1
     },
     {
-     "id": "509663",
-     "name": "Special Events",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
      "q": false,
-     "why": "not a game",
-     "r": 2
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
     },
     {
      "id": "21779",
@@ -7946,6 +7820,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
     },
     {
      "id": "1867279146",
@@ -7979,6 +7860,27 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 5
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 6
     }
    ]
   },
@@ -8000,11 +7902,18 @@
      "r": 2
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
      "q": false,
-     "why": "not on PS5",
-     "r": 5
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 6
     }
    ]
   },
@@ -8031,6 +7940,20 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 3
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -8045,11 +7968,25 @@
      "r": 1
     },
     {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 2
+    },
+    {
      "id": "1867279146",
      "name": "Grand Theft Auto VI",
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
     },
     {
      "id": "21779",
@@ -8071,11 +8008,32 @@
      "r": 1
     },
     {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -8095,6 +8053,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 2
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
     },
     {
      "id": "21779",
@@ -8123,11 +8088,25 @@
      "r": 2
     },
     {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 4
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -8149,11 +8128,25 @@
      "r": 2
     },
     {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -8168,11 +8161,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
      "q": false,
-     "why": "not released in 2026",
-     "r": 2
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 4
     },
     {
      "id": "21779",
@@ -8180,13 +8173,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
     }
    ]
   },
@@ -8201,11 +8187,11 @@
      "r": 1
     },
     {
-     "id": "509663",
-     "name": "Special Events",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
      "q": false,
-     "why": "not a game",
-     "r": 2
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
     },
     {
      "id": "21779",
@@ -8215,11 +8201,11 @@
      "r": 4
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 5
+     "r": 6
     }
    ]
   },
@@ -8234,11 +8220,18 @@
      "r": 1
     },
     {
-     "id": "509663",
-     "name": "Special Events",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
      "q": false,
-     "why": "not a game",
-     "r": 4
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
     },
     {
      "id": "21779",
@@ -8267,6 +8260,20 @@
      "r": 1
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
+    },
+    {
      "id": "1867279146",
      "name": "Grand Theft Auto VI",
      "q": true,
@@ -8286,11 +8293,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
      "q": false,
-     "why": "not released in 2026",
-     "r": 2
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 4
     },
     {
      "id": "21779",
@@ -8298,6 +8305,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -8312,18 +8326,18 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
      "q": false,
-     "why": "not released in 2026",
-     "r": 2
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "509672",
+     "name": "IRL",
      "q": false,
-     "why": "not on PS5",
-     "r": 5
+     "why": "not a game",
+     "r": 4
     },
     {
      "id": "21779",
@@ -8343,6 +8357,13 @@
      "q": false,
      "why": "not a game",
      "r": 1
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
     },
     {
      "id": "21779",
@@ -8371,6 +8392,13 @@
      "r": 1
     },
     {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -8397,18 +8425,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
      "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
     },
     {
      "id": "21779",
@@ -8430,11 +8451,11 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
      "q": false,
-     "why": "not released in 2026",
-     "r": 2
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
     },
     {
      "id": "21779",
@@ -8442,13 +8463,6 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 5
     }
    ]
   },
@@ -8463,11 +8477,11 @@
      "r": 1
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
      "q": false,
-     "why": "not on PS5",
-     "r": 3
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 2
     },
     {
      "id": "21779",
@@ -8475,6 +8489,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -8489,6 +8510,13 @@
      "r": 1
     },
     {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -8501,6 +8529,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -8515,18 +8550,18 @@
      "r": 1
     },
     {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 2
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
     }
    ]
   },
@@ -8541,18 +8576,18 @@
      "r": 1
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 2
-    },
-    {
      "id": "491931",
      "name": "Escape from Tarkov",
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 4
     },
     {
      "id": "21779",
@@ -8581,6 +8616,13 @@
      "r": 2
     },
     {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -8588,11 +8630,11 @@
      "r": 4
     },
     {
-     "id": "29595",
-     "name": "Dota 2",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
-     "r": 5
+     "r": 6
     }
    ]
   },
@@ -8619,6 +8661,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 4
     },
     {
      "id": "1867279146",
@@ -8659,6 +8708,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 5
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 6
     }
    ]
   },
@@ -8680,18 +8736,11 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
      "q": false,
-     "why": "not released in 2026",
-     "r": 4
-    },
-    {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 6
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 5
     }
    ]
   },
@@ -8713,18 +8762,18 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 6
     }
    ]
   },
@@ -8746,18 +8795,18 @@
      "r": 2
     },
     {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
      "why": "not on PS5",
      "r": 4
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 6
     }
    ]
   },
@@ -8791,6 +8840,13 @@
      "q": true,
      "why": "PS5 · first release 2026-11-19 · paid (no free-to-play signal found)",
      "r": 5
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 6
     }
    ]
   },
@@ -8810,6 +8866,20 @@
      "q": false,
      "why": "not on PS5",
      "r": 2
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 5
     },
     {
      "id": "21779",
@@ -8843,6 +8913,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
     }
    ]
   },
@@ -8897,11 +8974,18 @@
      "r": 2
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 3
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 5
     },
     {
      "id": "21779",
@@ -8935,6 +9019,20 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 4
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -8963,11 +9061,18 @@
      "r": 3
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 5
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 6
     }
    ]
   },
@@ -9003,11 +9108,11 @@
      "r": 4
     },
     {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
+     "id": "18122",
+     "name": "World of Warcraft",
      "q": false,
-     "why": "not released in 2026",
-     "r": 5
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
@@ -9015,25 +9120,11 @@
    "t": "2026-12-30T12:07:33Z",
    "top": [
     {
-     "id": "29595",
-     "name": "Dota 2",
-     "q": false,
-     "why": "not on PS5",
-     "r": 1
-    },
-    {
      "id": "509658",
      "name": "Just Chatting",
      "q": false,
      "why": "not a game",
      "r": 2
-    },
-    {
-     "id": "32982",
-     "name": "Grand Theft Auto V",
-     "q": false,
-     "why": "not released in 2026",
-     "r": 3
     },
     {
      "id": "491931",
@@ -9048,12 +9139,52 @@
      "q": false,
      "why": "not on PS5",
      "r": 5
-    },
+    }
+   ]
+  },
+  {
+   "t": "2026-12-30T19:47:33Z",
+   "top": [
     {
-     "id": "509663",
-     "name": "Special Events",
+     "id": "509658",
+     "name": "Just Chatting",
      "q": false,
      "why": "not a game",
+     "r": 1
+    },
+    {
+     "id": "491931",
+     "name": "Escape from Tarkov",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
+     "id": "21779",
+     "name": "League of Legends",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "free to play (IGDB tags it free-to-play)",
+     "r": 4
+    },
+    {
+     "id": "509672",
+     "name": "IRL",
+     "q": false,
+     "why": "not a game",
+     "r": 5
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
      "r": 6
     }
    ]
