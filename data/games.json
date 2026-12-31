@@ -47,13 +47,13 @@
   "ps5_release": 1733443200,
   "free": true,
   "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-30T19:47:33Z"
+  "checked_at": "2026-12-31T21:40:12Z"
  },
  "509672": {
   "name": "IRL",
   "igdb_id": "",
   "is_game": false,
-  "checked_at": "2026-12-30T19:47:33Z"
+  "checked_at": "2026-12-31T21:40:12Z"
  },
  "18122": {
   "name": "World of Warcraft",
@@ -64,7 +64,7 @@
   "ps5_release": null,
   "free": false,
   "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-30T19:47:33Z"
+  "checked_at": "2026-12-31T21:40:12Z"
  },
  "27471": {
   "name": "Minecraft",
