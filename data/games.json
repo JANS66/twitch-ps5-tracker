@@ -66,5 +66,16 @@
   "igdb_id": "",
   "is_game": false,
   "checked_at": "2027-01-01T09:58:36Z"
+ },
+ "18122": {
+  "name": "World of Warcraft",
+  "igdb_id": "123",
+  "is_game": true,
+  "on_ps5": false,
+  "first_release": 1101168000,
+  "ps5_release": null,
+  "free": false,
+  "free_source": "no free-to-play signal found",
+  "checked_at": "2027-01-01T17:58:11Z"
  }
 }
