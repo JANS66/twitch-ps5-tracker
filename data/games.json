@@ -3,18 +3,7 @@
   "name": "Just Chatting",
   "igdb_id": "",
   "is_game": false,
-  "checked_at": "2026-12-31T00:46:49Z"
- },
- "21779": {
-  "name": "League of Legends",
-  "igdb_id": "115",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 1256601600,
-  "ps5_release": null,
-  "free": true,
-  "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-31T07:35:51Z"
+  "checked_at": "2027-01-01T02:20:21Z"
  },
  "491931": {
   "name": "Escape from Tarkov",
@@ -25,18 +14,30 @@
   "ps5_release": null,
   "free": false,
   "free_source": "Steam says paid",
-  "checked_at": "2026-12-31T00:46:49Z"
+  "checked_at": "2027-01-01T02:20:21Z"
  },
- "1867279146": {
-  "name": "Grand Theft Auto VI",
-  "igdb_id": "52189",
+ "518203": {
+  "name": "Sports",
+  "igdb_id": "",
+  "is_game": false,
+  "checked_at": "2027-01-01T02:20:21Z"
+ },
+ "21779": {
+  "name": "League of Legends",
+  "igdb_id": "115",
   "is_game": true,
-  "on_ps5": true,
-  "first_release": 1795046400,
-  "ps5_release": 1795046400,
-  "free": false,
-  "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-31T07:35:51Z"
+  "on_ps5": false,
+  "first_release": 1256601600,
+  "ps5_release": null,
+  "free": true,
+  "free_source": "IGDB tags it free-to-play",
+  "checked_at": "2027-01-01T02:20:21Z"
+ },
+ "509672": {
+  "name": "IRL",
+  "igdb_id": "",
+  "is_game": false,
+  "checked_at": "2027-01-01T02:20:21Z"
  },
  "1702520304": {
   "name": "Path of Exile 2",
@@ -47,34 +48,6 @@
   "ps5_release": 1733443200,
   "free": true,
   "free_source": "IGDB tags it free-to-play",
-  "checked_at": "2026-12-31T21:40:12Z"
- },
- "509672": {
-  "name": "IRL",
-  "igdb_id": "",
-  "is_game": false,
-  "checked_at": "2026-12-31T21:40:12Z"
- },
- "18122": {
-  "name": "World of Warcraft",
-  "igdb_id": "123",
-  "is_game": true,
-  "on_ps5": false,
-  "first_release": 1101168000,
-  "ps5_release": null,
-  "free": false,
-  "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-31T21:40:12Z"
- },
- "27471": {
-  "name": "Minecraft",
-  "igdb_id": "135400",
-  "is_game": true,
-  "on_ps5": true,
-  "first_release": 1482105600,
-  "ps5_release": 1718841600,
-  "free": false,
-  "free_source": "no free-to-play signal found",
-  "checked_at": "2026-12-31T15:54:37Z"
+  "checked_at": "2027-01-01T02:20:21Z"
  }
 }
