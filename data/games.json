@@ -77,5 +77,27 @@
   "free": false,
   "free_source": "no free-to-play signal found",
   "checked_at": "2027-01-01T17:58:11Z"
+ },
+ "743": {
+  "name": "Chess",
+  "igdb_id": "",
+  "is_game": true,
+  "on_ps5": false,
+  "first_release": 1633132800,
+  "ps5_release": null,
+  "free": false,
+  "free_source": "no free-to-play signal found",
+  "checked_at": "2027-01-01T23:19:32Z"
+ },
+ "32399": {
+  "name": "Counter-Strike",
+  "igdb_id": "",
+  "is_game": true,
+  "on_ps5": false,
+  "first_release": 1069113600,
+  "ps5_release": null,
+  "free": false,
+  "free_source": "no free-to-play signal found",
+  "checked_at": "2027-01-01T23:19:32Z"
  }
 }
