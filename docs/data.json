@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T03:34:13Z",
+ "generated": "2027-01-02T10:59:56Z",
  "top_n": 6,
  "pick": null,
  "pick_history": [],
@@ -29,11 +29,11 @@
      "r": 4
     },
     {
-     "id": "509672",
-     "name": "IRL",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
      "q": false,
-     "why": "not a game",
-     "r": 5
+     "why": "not released in 2027",
+     "r": 6
     }
    ]
   },
@@ -53,6 +53,13 @@
      "q": false,
      "why": "not on PS5",
      "r": 3
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "not released in 2027",
+     "r": 4
     },
     {
      "id": "21779",
@@ -95,11 +102,11 @@
      "r": 4
     },
     {
-     "id": "509672",
-     "name": "IRL",
+     "id": "1702520304",
+     "name": "Path of Exile 2",
      "q": false,
-     "why": "not a game",
-     "r": 6
+     "why": "not released in 2027",
+     "r": 5
     }
    ]
   },
@@ -133,19 +140,19 @@
      "q": false,
      "why": "not on PS5",
      "r": 4
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 6
     }
    ]
   },
   {
    "t": "2027-01-02T03:34:13Z",
    "top": [
-    {
-     "id": "509672",
-     "name": "IRL",
-     "q": false,
-     "why": "not a game",
-     "r": 1
-    },
     {
      "id": "509658",
      "name": "Just Chatting",
@@ -161,13 +168,6 @@
      "r": 3
     },
     {
-     "id": "33214",
-     "name": "Fortnite",
-     "q": false,
-     "why": "not released in 2027",
-     "r": 4
-    },
-    {
      "id": "21779",
      "name": "League of Legends",
      "q": false,
@@ -179,6 +179,53 @@
      "name": "World of Warcraft",
      "q": false,
      "why": "not on PS5",
+     "r": 6
+    }
+   ]
+  },
+  {
+   "t": "2027-01-02T10:59:56Z",
+   "top": [
+    {
+     "id": "509658",
+     "name": "Just Chatting",
+     "q": false,
+     "why": "not a game",
+     "r": 1
+    },
+    {
+     "id": "491931",
+     "name": "Escape from Tarkov",
+     "q": false,
+     "why": "not on PS5",
+     "r": 2
+    },
+    {
+     "id": "21779",
+     "name": "League of Legends",
+     "q": false,
+     "why": "not on PS5",
+     "r": 3
+    },
+    {
+     "id": "18122",
+     "name": "World of Warcraft",
+     "q": false,
+     "why": "not on PS5",
+     "r": 4
+    },
+    {
+     "id": "32399",
+     "name": "Counter-Strike",
+     "q": false,
+     "why": "not on PS5",
+     "r": 5
+    },
+    {
+     "id": "1702520304",
+     "name": "Path of Exile 2",
+     "q": false,
+     "why": "not released in 2027",
      "r": 6
     }
    ]
